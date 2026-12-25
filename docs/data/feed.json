@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-24T19:31:43.425503+00:00",
+ "genere_le": "2026-12-25T00:05:23.302486+00:00",
  "categories": [
   {
    "id": "taux",
@@ -182,18 +182,18 @@
    "revision": null,
    "unite": "%",
    "note": "taux de la facilité de dépôt, celui qui pilote la rémunération de l'épargne",
-   "valeur": 2.75,
+   "valeur": null,
    "valeur_usd": null,
-   "variation": 0.0,
+   "variation": null,
    "variation_pct": null,
-   "date": "2026-12-24",
-   "source": "BCE",
-   "statut": "ok",
+   "date": null,
+   "source": null,
+   "statut": "indisponible",
    "repli": false,
-   "ecart_jours": 1,
+   "ecart_jours": null,
    "ambigu": null,
-   "erreur": null,
-   "periode": "24 h"
+   "erreur": "ReadTimeout: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=25)",
+   "periode": null
   },
   {
    "id": "bce_refi",
@@ -204,18 +204,18 @@
    "revision": null,
    "unite": "%",
    "note": "taux auquel la BCE refinance les banques commerciales",
-   "valeur": 2.9,
+   "valeur": null,
    "valeur_usd": null,
-   "variation": 0.0,
+   "variation": null,
    "variation_pct": null,
-   "date": "2026-12-24",
-   "source": "BCE",
-   "statut": "ok",
+   "date": null,
+   "source": null,
+   "statut": "indisponible",
    "repli": false,
-   "ecart_jours": 1,
+   "ecart_jours": null,
    "ambigu": null,
-   "erreur": null,
-   "periode": "24 h"
+   "erreur": "ReadTimeout: HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=25)",
+   "periode": null
   },
   {
    "id": "ester",
@@ -303,7 +303,7 @@
    "ecart_jours": 30,
    "ambigu": null,
    "erreur": "série arrêtée, dernière observation 2025-12",
-   "note_technique": "4 formulation(s) écartée(s) : prc_hicp_manr: arrêtée en 2025-12 / prc_hicp_manr: arrêtée en 2025-12",
+   "note_technique": "4 formulation(s) écartée(s) : prc_hicp_manr: arrêtée en 2025-12 / prc_hicp_manr: HTTPError",
    "periode": "un mois"
   },
   {
@@ -315,18 +315,19 @@
    "revision": null,
    "unite": "%",
    "note": null,
-   "valeur": null,
+   "valeur": 2.3,
    "valeur_usd": null,
-   "variation": null,
+   "variation": -0.1,
    "variation_pct": null,
-   "date": null,
-   "source": null,
-   "statut": "indisponible",
+   "date": "2025-12",
+   "source": "Eurostat",
+   "statut": "perime",
    "repli": false,
-   "ecart_jours": null,
+   "ecart_jours": 30,
    "ambigu": null,
-   "erreur": "ValueError: prc_hicp_manr: HTTPError / prc_hicp_manr: HTTPError / ei_cphi_m: HTTPError",
-   "periode": null
+   "erreur": "série arrêtée, dernière observation 2025-12",
+   "note_technique": "3 formulation(s) écartée(s) : prc_hicp_manr: arrêtée en 2025-12 / prc_hicp_manr: arrêtée en 2025-12",
+   "periode": "un mois"
   },
   {
    "id": "chomage_ze",
@@ -469,18 +470,18 @@
    "revision": null,
    "unite": "% du PIB",
    "note": null,
-   "valeur": -5.1,
+   "valeur": null,
    "valeur_usd": null,
-   "variation": 0.7,
+   "variation": null,
    "variation_pct": null,
-   "date": "2025",
-   "source": "Eurostat",
-   "statut": "ok",
+   "date": null,
+   "source": null,
+   "statut": "indisponible",
    "repli": false,
-   "ecart_jours": 366,
+   "ecart_jours": null,
    "ambigu": null,
-   "erreur": null,
-   "periode": "un an"
+   "erreur": "ValueError: gov_10dd_edpt1: HTTPError",
+   "periode": null
   },
   {
    "id": "inflation_fr",
@@ -756,11 +757,11 @@
    "revision": null,
    "unite": "%",
    "note": "le taux qui commande tous les marchés mondiaux",
-   "valeur": 5.03,
+   "valeur": 5.04,
    "valeur_usd": null,
    "variation": 0.01,
    "variation_pct": null,
-   "date": "12/23/2026",
+   "date": "12/24/2026",
    "source": "Trésor américain",
    "statut": "ok",
    "repli": false,
@@ -778,11 +779,11 @@
    "revision": null,
    "unite": "%",
    "note": null,
-   "valeur": 4.86,
+   "valeur": 4.85,
    "valeur_usd": null,
-   "variation": 0.01,
+   "variation": -0.01,
    "variation_pct": null,
-   "date": "12/23/2026",
+   "date": "12/24/2026",
    "source": "Trésor américain",
    "statut": "ok",
    "repli": false,
@@ -1088,8 +1089,8 @@
    "note": null,
    "valeur": 60615.39,
    "valeur_usd": null,
-   "variation": 133.04,
-   "variation_pct": 0.22,
+   "variation": -823.37,
+   "variation_pct": -1.34,
    "date": "2026-12-24",
    "source": "Yahoo Finance",
    "statut": "ok",
@@ -1240,11 +1241,11 @@
    "revision": null,
    "unite": "€",
    "note": null,
-   "valeur": 45225,
-   "valeur_usd": 48435,
+   "valeur": 45983,
+   "valeur_usd": 49248,
    "variation": null,
-   "variation_pct": 2.66,
-   "date": "2026-12-24",
+   "variation_pct": 4.39,
+   "date": "2026-12-25",
    "source": "CoinGecko",
    "statut": "ok",
    "repli": false,
@@ -1262,11 +1263,11 @@
    "revision": null,
    "unite": "€",
    "note": null,
-   "valeur": 1435.28,
-   "valeur_usd": 1537.16,
+   "valeur": 1458.03,
+   "valeur_usd": 1561.57,
    "variation": null,
-   "variation_pct": 1.27,
-   "date": "2026-12-24",
+   "variation_pct": 2.06,
+   "date": "2026-12-25",
    "source": "CoinGecko",
    "statut": "ok",
    "repli": false,
@@ -1284,11 +1285,11 @@
    "revision": null,
    "unite": "€",
    "note": null,
-   "valeur": 55.95,
-   "valeur_usd": 59.92,
+   "valeur": 57.17,
+   "valeur_usd": 61.23,
    "variation": null,
-   "variation_pct": 0.77,
-   "date": "2026-12-24",
+   "variation_pct": 3.14,
+   "date": "2026-12-25",
    "source": "CoinGecko",
    "statut": "ok",
    "repli": false,
@@ -1306,11 +1307,11 @@
    "revision": null,
    "unite": "Md €",
    "note": null,
-   "valeur": 1676.5,
-   "valeur_usd": 1795.5,
+   "valeur": 1699.4,
+   "valeur_usd": 1820.0,
    "variation": null,
-   "variation_pct": -0.65,
-   "date": "2026-12-24",
+   "variation_pct": 0.6,
+   "date": "2026-12-25",
    "source": "CoinGecko",
    "statut": "ok",
    "repli": false,
@@ -1328,11 +1329,11 @@
    "revision": null,
    "unite": "%",
    "note": null,
-   "valeur": 54.3,
+   "valeur": 54.4,
    "valeur_usd": null,
    "variation": null,
    "variation_pct": null,
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "source": "CoinGecko",
    "statut": "ok",
    "repli": false,
@@ -1350,11 +1351,11 @@
    "revision": null,
    "unite": "/100",
    "note": "Extreme Fear",
-   "valeur": 13.0,
+   "valeur": 15.0,
    "valeur_usd": null,
-   "variation": 3.0,
+   "variation": 2.0,
    "variation_pct": null,
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "source": "Alternative.me",
    "statut": "ok",
    "repli": false,
@@ -1372,18 +1373,19 @@
    "revision": null,
    "unite": "%",
    "note": null,
-   "valeur": null,
+   "valeur": 2.0,
    "valeur_usd": null,
-   "variation": null,
+   "variation": -0.6,
    "variation_pct": null,
-   "date": null,
-   "source": null,
-   "statut": "indisponible",
+   "date": "2025-12",
+   "source": "Eurostat",
+   "statut": "perime",
    "repli": false,
-   "ecart_jours": null,
+   "ecart_jours": 30,
    "ambigu": null,
-   "erreur": "ValueError: prc_hicp_manr: HTTPError / ei_cphi_m: HTTPError",
-   "periode": null
+   "erreur": "série arrêtée, dernière observation 2025-12",
+   "note_technique": "2 formulation(s) écartée(s) : prc_hicp_manr: arrêtée en 2025-12 / ei_cphi_m: HTTPError",
+   "periode": "un mois"
   },
   {
    "id": "chomage_de",
@@ -1505,18 +1507,18 @@
    "revision": null,
    "unite": "pts",
    "note": "au-dessus de 100, les ménages sont optimistes",
-   "valeur": -20.2,
+   "valeur": null,
    "valeur_usd": null,
-   "variation": 1.7,
+   "variation": null,
    "variation_pct": null,
-   "date": "2026-11",
-   "source": "Eurostat",
-   "statut": "ok",
+   "date": null,
+   "source": null,
+   "statut": "indisponible",
    "repli": false,
-   "ecart_jours": 31,
+   "ecart_jours": null,
    "ambigu": null,
-   "erreur": null,
-   "periode": "un mois"
+   "erreur": "ValueError: ei_bsco_m: HTTPError",
+   "periode": null
   },
   {
    "id": "prix_logements_fr",
@@ -1538,7 +1540,7 @@
    "ecart_jours": 92,
    "ambigu": null,
    "erreur": null,
-   "note_technique": "1 formulation(s) écartée(s) : prc_hpi_q: ValueError",
+   "note_technique": "1 formulation(s) écartée(s) : prc_hpi_q: HTTPError",
    "periode": "un trimestre"
   },
   {
@@ -1784,7 +1786,7 @@
    "id": "treasury_10a",
    "label": "Taux 10 ans États-Unis",
    "message": "Le taux 10 ans américain dépasse 5 %",
-   "valeur": 5.03,
+   "valeur": 5.04,
    "precedent": null,
    "unite": "%"
   }
@@ -1794,149 +1796,171 @@
   {
    "label": "Décision de taux de la Fed",
    "date": "2026-10-28",
-   "jours": -57,
+   "jours": -58,
    "detail": "annonce à 20h, heure de Paris"
   },
   {
    "label": "Décision de taux de la BCE",
    "date": "2026-10-29",
-   "jours": -56,
+   "jours": -57,
    "detail": "annonce à 14h15, conférence de presse à 14h45"
   },
   {
    "label": "Décision de taux de la Fed",
    "date": "2026-12-09",
-   "jours": -15,
+   "jours": -16,
    "detail": "avec les projections et le dot plot"
   },
   {
    "label": "Décision de taux de la BCE",
    "date": "2026-12-17",
-   "jours": -7,
+   "jours": -8,
    "detail": "avec projections macroéconomiques"
   },
   {
    "label": "Croissance du PIB français",
    "date": "2026-12-30",
-   "jours": 6,
+   "jours": 5,
    "detail": "Insee, publication trimestrielle fin janvier, avril, juillet et octobre"
   },
   {
    "label": "Inflation France, première estimation",
    "date": "2026-12-31",
-   "jours": 7,
+   "jours": 6,
    "detail": "Insee, 8h45"
   },
   {
    "label": "Emploi américain (chiffres mensuels)",
    "date": "2027-01-01",
-   "jours": 8,
+   "jours": 7,
    "detail": "créations d'emplois et taux de chômage, 14h30 heure de Paris"
   },
   {
    "label": "Inflation zone euro, première estimation",
    "date": "2027-01-02",
-   "jours": 9,
+   "jours": 8,
    "detail": "Eurostat"
   },
   {
    "label": "Chômage zone euro",
    "date": "2027-01-03",
-   "jours": 10,
+   "jours": 9,
    "detail": "Eurostat"
   },
   {
    "label": "Inflation américaine",
    "date": "2027-01-12",
-   "jours": 19,
+   "jours": 18,
    "detail": "indice des prix à la consommation, 14h30 heure de Paris"
   },
   {
    "label": "Indice des prix définitif",
    "date": "2027-01-15",
-   "jours": 22,
+   "jours": 21,
    "detail": "Insee"
   },
   {
    "label": "Compte rendu de la dernière réunion de la Fed",
    "date": "2027-01-20",
-   "jours": 27,
+   "jours": 26,
    "detail": "publié environ trois semaines après chaque décision"
   },
   {
    "label": "Décision de taux de la Fed",
    "date": "2027-01-27",
-   "jours": 34,
+   "jours": 33,
    "detail": null
   },
   {
    "label": "Révision du Livret A, du LDDS et du LEP",
    "date": "2027-02-01",
-   "jours": 39,
+   "jours": 38,
    "detail": "nouveau taux applicable au 1er février"
   },
   {
    "label": "Décision de taux de la BCE",
    "date": "2027-02-04",
-   "jours": 42,
+   "jours": 41,
    "detail": null
   },
   {
    "label": "Décision de taux de la Fed",
    "date": "2027-03-17",
-   "jours": 83,
+   "jours": 82,
    "detail": "avec les projections et le dot plot"
   },
   {
    "label": "Décision de taux de la BCE",
    "date": "2027-03-18",
-   "jours": 84,
+   "jours": 83,
    "detail": "avec projections macroéconomiques"
   },
   {
    "label": "Ouverture de la déclaration de revenus",
    "date": "2027-04-10",
-   "jours": 107,
+   "jours": 106,
    "detail": null
   },
   {
    "label": "Décision de taux de la Fed",
    "date": "2027-04-28",
-   "jours": 125,
+   "jours": 124,
    "detail": null
   },
   {
    "label": "Décision de taux de la BCE",
    "date": "2027-04-29",
-   "jours": 126,
+   "jours": 125,
    "detail": null
   },
   {
    "label": "Décision de taux de la Fed",
    "date": "2027-06-09",
-   "jours": 167,
+   "jours": 166,
    "detail": "avec les projections et le dot plot"
   },
   {
    "label": "Décision de taux de la BCE",
    "date": "2027-06-10",
-   "jours": 168,
+   "jours": 167,
    "detail": "avec projections macroéconomiques"
   },
   {
    "label": "Décision de taux de la BCE",
    "date": "2027-07-22",
-   "jours": 210,
+   "jours": 209,
    "detail": null
   },
   {
    "label": "Décision de taux de la Fed",
    "date": "2027-07-28",
-   "jours": 216,
+   "jours": 215,
    "detail": null
   }
  ],
  "articles": [
+  {
+   "conserver": 21,
+   "id": "5979eaa965334918",
+   "titre": "Au cœur de l'économie Bitcoin du dark web russe à 480 millions de dollars",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRDhETm5VRmEyY2V4TEwzVnBQSi0xQUhycWZrT0FfcUQ2Q2JockE0TEI3X09ndE16dVppLTZ3RGh1SkdOQ3QwWTduN0lUSWhMUkwzNnV5YTk4S19PWVRicmFsSFdaemxkVXRjUWduYnBra2hxc1ZTeFNzSW5VOVFia0NzMTFpNEx2X05keHp3?oc=5",
+   "source": "Yahoo Finance France",
+   "rubrique": "Crypto",
+   "categorie": "crypto",
+   "genre": "recherche",
+   "publie_le": "2026-12-24T19:39:09+00:00",
+   "date_estimee": false,
+   "resume": "",
+   "score": 32,
+   "signaux": [],
+   "premiere_vue": "2026-12-25T00:05:23.259741+00:00",
+   "autres": [
+    {
+     "source": "BeInCrypto",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNanR1dlZSaE16ODdyRm9TY3JJRkVXNE5hUUxETG0zbVRIVlhzNlNJV1pxZ3R5cW9qSm1nX2hoX0dYSUl5dHl6dGw3dER3Y2NCY2VlTmJPZG9PdnNKb3RGdHNOQmVGLVV1bXdpSUNtUTVLRU81cFVLLWlxTlNZRGxoeg?oc=5"
+    }
+   ]
+  },
   {
    "conserver": 21,
    "id": "1aa8961acafa97f5",
@@ -1966,7 +1990,7 @@
    "publie_le": "2026-12-24T16:49:10+00:00",
    "date_estimee": false,
    "resume": "",
-   "score": 38,
+   "score": 32,
    "signaux": [
     "sanction"
    ],
@@ -1975,6 +1999,10 @@
     {
      "source": "News Assurances Pro",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUU9YWlJSdWtQOVlfQ1E3OFNnME9ELVhheHJnTnFzdVl6VWNsdzJlMXlOUEhacktQcGpXY3Bnd3FRVXBGMVZ0VkpYeVlhZlNXOXRsMDc1MFo1NEE5MGxFeV9CVWRrVElvczRlU2JKaWxqc3JWMzM1bGhjWG9qNG15RTN5TzhTMk9XcWNCZWRnelBCdEM1V3BfcThOYVUwZVljZGI4ZjNlS1c3UG1uU1E?oc=5"
+    },
+    {
+     "source": "Les Echos",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZEtkejFTR3pBM2xIMkM0a3l3NGlFQnBGblRyZG1tUEI2SmZSakN4S0x6TVpGY2h6SVA3YzFsejByVTNuSXFYT1BtQkI5THliRXZYZ3h4ZklCcThBMXpOTlptRURYVFBHdVNKYl9HQUs5b24wYzZPTGtYbHhaRzJsamRZWVM0elMtVWlja2V1U3hqalBhZlhGWkdlTHlHcjZsUVJLTkVJUWNYbXhfeWFwb3ZsVElOTGxYbnRxVFo4STZObXhielZXY3hrRQ?oc=5"
     }
    ]
   },
@@ -1990,7 +2018,7 @@
    "publie_le": "2026-12-24T16:01:00+00:00",
    "date_estimee": false,
    "resume": "",
-   "score": 22,
+   "score": 16,
    "signaux": [],
    "premiere_vue": "2026-12-24T19:31:43.378520+00:00",
    "autres": []
@@ -2007,7 +2035,7 @@
    "publie_le": "2026-12-24T14:45:00+00:00",
    "date_estimee": false,
    "resume": "",
-   "score": 32,
+   "score": 26,
    "signaux": [],
    "premiere_vue": "2026-12-24T19:31:43.378520+00:00",
    "autres": []
@@ -2024,7 +2052,7 @@
    "publie_le": "2026-12-24T14:41:46+00:00",
    "date_estimee": false,
    "resume": "",
-   "score": 32,
+   "score": 26,
    "signaux": [],
    "premiere_vue": "2026-12-24T19:31:43.378520+00:00",
    "autres": []
@@ -2039,23 +2067,6 @@
    "categorie": "marches",
    "genre": "recherche",
    "publie_le": "2026-12-24T14:21:00+00:00",
-   "date_estimee": false,
-   "resume": "",
-   "score": 32,
-   "signaux": [],
-   "premiere_vue": "2026-12-24T19:31:43.378520+00:00",
-   "autres": []
-  },
-  {
-   "conserver": 21,
-   "id": "d5f760347f910a3a",
-   "titre": "En Suisse, Lugano, la capitale européenne du bitcoin secouée par la crise des cryptomonnaies",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTWxSa1FsSG1GdFJGbWxXcVBNTlk5NTFHNS1fR0ZFR2ZnRS14eE4zUERZZFhqaEFzRzBlVEwxWEFLVlNYLW5fYUZnTzRaR1pGZ0sySkJheklDZnNtVTBCQzJ5YWFMckRHeE9vaDJuRHNUNlp2a0Q5T2gzT2tYZkdqbHAxQ0h4Z2tpTzcxVnFCX3pPeUQ0WlJRYXBYVkxDMmw1SllUVTZFTktMNEJUM18wc0hwNGM3V3dZTHV6dlBFNnhlZERsRUQtOWExR3VTU1BVMVMzYWYwTm56S3N4OUx2TkcwcEFLMEJsMnZKTW8zM0Y?oc=5",
-   "source": "Le Monde.fr",
-   "rubrique": "Crypto",
-   "categorie": "crypto",
-   "genre": "recherche",
-   "publie_le": "2026-12-24T14:00:06+00:00",
    "date_estimee": false,
    "resume": "",
    "score": 32,
@@ -2082,14 +2093,6 @@
     {
      "source": "Yahoo Finance France",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLTc2a3BKVmo4N1RvYmlzSTVYbXN0cW1tb3dpUWo1SEF2TTlKYjNVMDdfd0xQOXVzOXRqTmwwU3UyMG5wUmxkUnBZM2RTTDQ5ckZzcEtnem5xT3dyejBPbmFtajdpeTU1U1BCRU55c3FqN2Q2V3h2SXdYbWRBT3VlZGhPek1VSW9tendQSUVPSmFvQQ?oc=5"
-    },
-    {
-     "source": "Idéal Investisseur",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaVRIVndPMmUtU0VVTkZ4ODkwVk42ZXM3c1owRGY5SzhNTHlrR05XODdDcXNKVHAzVmswUEpNQVVVZ2RuQ2hWSHZsUmlnazh1YV9sSFFzaUZTZGh2T3N5dXhxN1dKZ2wzRlAxcDRiQTNUOHA2WW9ROFJZSHlhZEwxMDRORzBVSTU1RWQ1cGhwSkh5YnVTYnlNdnVDV2FKYVdXb0VYejBULU9OSGxZZUVPdmdOTHNrY194c25BUWExWDlxYUstU29mVkJvdVNnUQ?oc=5"
-    },
-    {
-     "source": "BFM Bourse",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUHFYdFNOTW5hQVBrYUpfNEhtUjk0VkVTU2c3NFc3YTdUM2lLRl9uZEl1NjF4c0NnLTVvbU94Q2FFTzZVc0lVdXlONG8tNUtCNUtBRGhCQXltWUZsYUZLbXlkYzQ3TVVXZVdvOHRXZW5NRGdyc05YSDdRZS1hMWVBalA5M2JNcUlkVjZzS1o2YjNKbVRCbmIzMTJGc2VKTzNkY0swN0R6UnJjUmhTNEFFV0xqSjc4QWRJZWg5YWlRX0xBZ3NrMFp5bHpR?oc=5"
     }
    ]
   },
@@ -2204,22 +2207,6 @@
    "premiere_vue": "2026-12-24T19:31:43.378520+00:00",
    "autres": [
     {
-     "source": "Capital.fr",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSHB0clZCTGF5OTlRZ3FES0pWTU4tWTEtMU93YXJROUhBT0FvdlNUeUR6dTE4dkJ4MGNtcGV1aUMwUV9TUUg1YlhCcGRjSmNvQjRHVFpEOWtMbnJfcFE5c3cxMXdXUXJwR3BqU0lJQzNadzJOSTUxeHktZWxmQmNpN3VTazhORWt4blE1czRhcFNiSEFTazlOY0hqcll0cWhxa3p5NVZrVG1XX01JOE9EV1NXeldHb1VIUEtuUWV0TFpKTEhoNS1nMWhtQTN3X3JMeFF4T2wwbmRXZGJYbjNqTmRGb0pXMG1iSENXcQ?oc=5"
-    },
-    {
-     "source": "CNews",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeXlINjBidWtPeHVuM0JfeTN2Q2pBZkxJQ0ZZTkJwb1lDdnFqM0dJRVRzcHNzc2lVdkpsNUI1bld2SW11OG1FR2d3dGs4WWhSYVM5OUlFVEEtcGtDaEtIN1BFVS1SRnVTbGdrOG84NjRRTExDWjdBUXM5ZFVPSG1LMkdjemIwaDVna01razJSY1o2YlRZQXI3ZG9ZdF9yV1U0RXFqRWVUdGJUZFF4YWNVZnhab3ozTWlWSXE4dw?oc=5"
-    },
-    {
-     "source": "Actu.fr",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdllYakh3bXB1dTZPck5ORmdsWDhKN3JJa0hnbHZSSDVYVmUxRHJjQkZKS056eTJ3SHpEdEJkZ3c0elNvVzBIN0k4ZXI4TGU4ZFRhY1VLQVBTcXBaVzltQ18xNWtPak9WMVQ5TzJiNWdkaEJhRU9BX0hYMjl6YlZlbU1mSXZlUkVjN1dZVktVNnBGRzJ5VkNLVEt3dVF0dE15RDdlYU1zdTY4a2pZRmJmTHRNeGszLXZFdHJXakcwNlhacmlTeTdVTXdfa2xudWc?oc=5"
-    },
-    {
-     "source": "Head Topics",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM1VyMGptOFBjNkY1cDFHcFlpaE0zejh1WnM0cGNlU01GMjR3dzhPQWJiNjVRUzFYbW83U01JV2pULXBXcFlwT2Z0RVM1ZTJ2cU8tVW1Uek51WXdyMWlJY0hVMFRSRUJqZF9HMnl2RkhtLWhTVWgwaDhmUkhacjZUSk9xZElQanFEV0ZyM2JibEM0cWtKU1Y1bVlKRlI?oc=5"
-    },
-    {
      "source": "BFM",
      "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPZC1TUGhwOFYwQktRZDZ0elRHMzJ2djNNX0RGQW92Y2pLMjBPaDFzQmE5RWRkV05LTW10NG5HWTFBYlBuVjJQWXVkakRscHdWeEk5RkpxbFp0TnVaekdGMExyS1djbzFuM0NxSDlXWUs5OWJmYzFyN0o5bDNBeGVINllMZVl4LTdsZXJwUG9rVEs0aEtuTm1HdXVPTTZxMTJoUXpMTkY5SC1GdDVqdEFxUUVoSmUwZ09BQkpiQ3d1V2RDZWVNN3c1akgxZ0dtRDJJdG5QZXFZbEhwd0xndU9HYmgxeEFaVTVaZ09JNHhTMWRTYnhuYW05X2lhSmRHcnNKVG5SakpXbkpnRHFUcUJEc1lnTjJHRkFrenlLYkc2RkdWeUFZbDAzeG1TSWdUWmMwVFNlOG9RN3BaRTk1OXd1VkRKOS10OWh3SVZYbUtiUnI3TWp6cUNkSEpWTHZoa0Z2OTVZU1VOd2VZcThYekpEczVJR0dZeDVoU3MwXw?oc=5"
     },
@@ -2240,6 +2227,22 @@
      "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOa3pvd3N1X3ZncEVlWDdJVE1kUVZ4eTBxb1BnaEZjNVFSTnNIYWJJTW95bXZRbnpXOHhXR2d2MUtVTVJMdWZKVHhPYmltTHpPbzJkOTV6dlJVNFUzNFJxRl9xRmtQVHRJXzBGNmtoOHYxM3YybzJIV09Gd2x1Y0NnYml5SUpYX2FkaWdOTndvZ3F6Q3RvN0Ria2Z1WWdxc0FpOGVVbDEwSEhXSGlnNFE1cGJZR2ZSd21qekVzdzNoY0hNeFFjS3o0SDcyQjNiYkRZbzdwT2hzYURVWldUVkRuZ2N0eGZxWDZUV2txZVl1d0JVSUtPb1Nqb2U1OGtNNXZFQ1VpdldGS3FRT2dIZHZaWjVsUGFxVFVKMkdva3JHSmlSZzFxejdISXJrTEdMMjMzbWFOYkx5WWZONWljWDVSTjFWOXhnLXJTejJRZkZIa2xtd1RnZkRqb205ZzlWZ1kzeUVXbkJnR2dobFN5ajZ5NmlPZHdCYVRVU3c?oc=5"
     },
     {
+     "source": "Capital.fr",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSHB0clZCTGF5OTlRZ3FES0pWTU4tWTEtMU93YXJROUhBT0FvdlNUeUR6dTE4dkJ4MGNtcGV1aUMwUV9TUUg1YlhCcGRjSmNvQjRHVFpEOWtMbnJfcFE5c3cxMXdXUXJwR3BqU0lJQzNadzJOSTUxeHktZWxmQmNpN3VTazhORWt4blE1czRhcFNiSEFTazlOY0hqcll0cWhxa3p5NVZrVG1XX01JOE9EV1NXeldHb1VIUEtuUWV0TFpKTEhoNS1nMWhtQTN3X3JMeFF4T2wwbmRXZGJYbjNqTmRGb0pXMG1iSENXcQ?oc=5"
+    },
+    {
+     "source": "CNews",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeXlINjBidWtPeHVuM0JfeTN2Q2pBZkxJQ0ZZTkJwb1lDdnFqM0dJRVRzcHNzc2lVdkpsNUI1bld2SW11OG1FR2d3dGs4WWhSYVM5OUlFVEEtcGtDaEtIN1BFVS1SRnVTbGdrOG84NjRRTExDWjdBUXM5ZFVPSG1LMkdjemIwaDVna01razJSY1o2YlRZQXI3ZG9ZdF9yV1U0RXFqRWVUdGJUZFF4YWNVZnhab3ozTWlWSXE4dw?oc=5"
+    },
+    {
+     "source": "Actu.fr",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdllYakh3bXB1dTZPck5ORmdsWDhKN3JJa0hnbHZSSDVYVmUxRHJjQkZKS056eTJ3SHpEdEJkZ3c0elNvVzBIN0k4ZXI4TGU4ZFRhY1VLQVBTcXBaVzltQ18xNWtPak9WMVQ5TzJiNWdkaEJhRU9BX0hYMjl6YlZlbU1mSXZlUkVjN1dZVktVNnBGRzJ5VkNLVEt3dVF0dE15RDdlYU1zdTY4a2pZRmJmTHRNeGszLXZFdHJXakcwNlhacmlTeTdVTXdfa2xudWc?oc=5"
+    },
+    {
+     "source": "Head Topics",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM1VyMGptOFBjNkY1cDFHcFlpaE0zejh1WnM0cGNlU01GMjR3dzhPQWJiNjVRUzFYbW83U01JV2pULXBXcFlwT2Z0RVM1ZTJ2cU8tVW1Uek51WXdyMWlJY0hVMFRSRUJqZF9HMnl2RkhtLWhTVWgwaDhmUkhacjZUSk9xZElQanFEV0ZyM2JibEM0cWtKU1Y1bVlKRlI?oc=5"
+    },
+    {
      "source": "Sud Ouest",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdjFTaV9FZHFCeDBBdU5oWkRVdnVjV0NKODNIWGM4clBva2o5ci03Z05JeERRVFNreXEyTXcybWNNUkN2OUx1Zkhlc0xfU25wRjJZYnJ4WHdvN090bmNxMGdwVkFYNjNzcmZic0I0TENldENBbzVxYURuazBWeVh4QTNOZHQtMHFjeE9TUWh2YzlSRTZNUTZzS05pTW9YVW51eXc2Zmh3cjIySzdXRTJoSncxVmlCX3Z0SzRmUjlNaWk2MndsemdNdEplUHNEeW5RZDI5RG5tZzdnYXhSek9YYjB0dkVKRE1pakJSTkFn?oc=5"
     },
@@ -2248,16 +2251,52 @@
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50Qmd4U1V0RnMxYjdUVHpBcEp1WTRZWFg0QTNqcTlTb1p6dy0zeTAzbF9JeFhMMXY4VkNrTmtCeE1zV3paUVZ6VEpjUlNOams5Y2p5OXJoc2hYczBNdGpwQ0t3?oc=5"
     },
     {
-     "source": "Les Echos",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZEtkejFTR3pBM2xIMkM0a3l3NGlFQnBGblRyZG1tUEI2SmZSakN4S0x6TVpGY2h6SVA3YzFsejByVTNuSXFYT1BtQkI5THliRXZYZ3h4ZklCcThBMXpOTlptRURYVFBHdVNKYl9HQUs5b24wYzZPTGtYbHhaRzJsamRZWVM0elMtVWlja2V1U3hqalBhZlhGWkdlTHlHcjZsUVJLTkVJUWNYbXhfeWFwb3ZsVElOTGxYbnRxVFo4STZObXhielZXY3hrRQ?oc=5"
-    },
-    {
-     "source": "Mediaterranee",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTcyN2RIcFRrdXBkdllLMDQxaERvTE03UUxlRUpUYVBveVpxd3JMV2FkbDNjQUV5a21zdTkwTjNpWldXUFlTVlh0b0E3dXpwMF9CeXY2aEY2bWVuTG9GYXVyRHBtNE5fNE9Fd3drdHlvMmtodVcwc3M4SlkwemUyWnFlZGtmbklfUDh2MUlZWjZ0cno3U0ZZQ2lFQlZzaWY1dEVmZXVXejhZbkRBb0VTUDl0VG0?oc=5"
-    },
-    {
      "source": "MoneyVox",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRV9Scm9BMVA5bWYycGZhNGhoQldpczlEZ2FRVU5aUzJJVmhkQ3VabWg5VWM0eS1Uc01iZlNsWFRLcjBBTkxCQmQxc3JuYnlVZUg3cG12Y1JhWjdqUVBhTlEySGtXRDB5amg4REhHNHNMblNQVmFrYUhvRXBQd1hqUjNxbW1VVWw5b1V6RFhiQlhiMEdqTnpLNEJvM0ZBTzJtTUp3WHUwd1dlc3N4WFl2a1ZXVDRlV2JF?oc=5"
+    }
+   ]
+  },
+  {
+   "conserver": 21,
+   "id": "954b5cc71f775206",
+   "titre": "Crypto-actifs : ce que le fisc recevra des plateformes",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvWjBZSDJCdWVabGo5aTYyd1hJeGMyMURfOUlTWk5GSkxpcG04clUteVJ6azdrN0tQMDh2RUliM0dMMlRHM2FqYzR0UHhCWnNKM0RhcnhYTzk4UQ?oc=5",
+   "source": "Cyril Jarnias",
+   "rubrique": "Crypto",
+   "categorie": "crypto",
+   "genre": "recherche",
+   "publie_le": "2026-12-24T09:49:21+00:00",
+   "date_estimee": false,
+   "resume": "",
+   "score": 26,
+   "signaux": [],
+   "premiere_vue": "2026-12-25T00:05:23.259741+00:00",
+   "autres": [
+    {
+     "source": "Elliptic",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSll3MC1FTHF0NkQyZHYtc1RBNzdaLTk5X0FnWkZWd1lyem1YX1RTZDdUNGVrSHlmZGg1T3RmUW5BN0w4WldnQlhObU1WNWRqOTBLdjdDR0pOS1RRWFpiYzEtR3FZemxmamhGWXBoakFvUnE4MkRhdjVaZUJLd2VHQnFB?oc=5"
+    }
+   ]
+  },
+  {
+   "conserver": 21,
+   "id": "cbd6ea8da822428c",
+   "titre": "La chute du pétrole nourrit la confiance en Europe",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQMncxbnY2aHk2TGJEZXYxR0hQQlpfT0pBT3dER2pKYUpHV2s4U1RHd1pHZFp3RkwxS3hTUERoaW5GMHNmT3BLLUpRZEtYdHVXTWYwdzRYeFBqRzFxZjFYR1ZGSGE4cFRiWm9jemJVbE5rQkphOVdaMnV5LUlGZ2w5ejAySGNjUjIySkZrWU1jbHJYRWJFc0dhTk9mU0sxa0pBOTVHemx1d0w5eGRRTHlpWVczNzR2MDlwV3NMZEgtaHktRTY5Y1Z1ZEJLRmtQTkJDQWc2Yy1UTDNvYm5wTU1WdXF6elBJQ2czRV9MalZRdm05bkZjaVJ0bHNWTUxuRWs1NlRBRGRWWDZEcnNxcTFGRQ?oc=5",
+   "source": "Bourse Direct",
+   "rubrique": "Géopolitique à effet marché",
+   "categorie": "geo",
+   "genre": "recherche",
+   "publie_le": "2026-12-24T09:28:00+00:00",
+   "date_estimee": false,
+   "resume": "",
+   "score": 26,
+   "signaux": [],
+   "premiere_vue": "2026-12-24T12:19:48.751878+00:00",
+   "autres": [
+    {
+     "source": "France 24",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcFhJWmUzdkNRWWdSQjVUSFUxZFRTSndkOGdjWVZUV29RTXRoWVE1VnJIWHM0ZGdwNTYwZUt1SWhMMkR1R0NJa0RNamxsMWF4bk5QaUNTQ1NwOFYwQ2pIWTBzTG1XakJ3N2Y1bExia0gxYUhPMnZmc0ZTVTVQaTV6SXJDclFjT2h0MzBCa3lQaTExUHF4OTJFVzlGbFNxTDFIUENvbWRiR2VuVnJaWmJYWGpYQnpUQU5mWmxDdGhIb0x0WmdVUF82Z3ZSbk1hZFVvM1UzUk9jZHR3QXk4b3ZnTg?oc=5"
     }
    ]
   },
@@ -2293,16 +2332,7 @@
    "score": 26,
    "signaux": [],
    "premiere_vue": "2026-12-24T12:19:48.751878+00:00",
-   "autres": [
-    {
-     "source": "Boursier.com",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONXJXQURaUmFJOFNYMV9haUcwckdyTkVfNFBvLTBTdkZwTGh4TjJHSzVvNEFtYnMtVnJna2puM19XdXdhVDdJbUNiZk9wZENNWTFtUVNxcWVxVjhqeTBqZ18yTTdLQk1XU1lSRVh6SlMwV1dNd254VlBiNkRvUFpWUktMNmxHRTFwa19XR2pObFpNT1h6Q3JLbklzOEM1bXlPSTVaVW1VSVpaNlh3eDZuV2MtRnlDNjY5THc?oc=5"
-    },
-    {
-     "source": "Les Echos",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZXUzXzhmMjdfSS1HMThkaExvVUFRVkkzZlZGTDJUVXBZeDB4ZTBoUFA3dTBQVjkxdVoyNkdQR1dHYjY4YmN2SGhacHhqU05QaWdUU2JxZXBha2I5TFVyWnFRZWplNDlaclRIOWV6RmhkNTZfU00zOVowcEpaT0Y2RWJHZ1lmZzFkZWdkQXkteW9QMzhQUG5sUzlCZkgyQVdOMDVremZRdFN4a3hrc3BxaUR0UkRYYUdMOW1SMm5FcW1EUFU5WUlUUXVQMXRHMXIxR1Y4?oc=5"
-    }
-   ]
+   "autres": []
   },
   {
    "conserver": null,
@@ -2361,6 +2391,10 @@
     {
      "source": "ici.fr",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTkNIelVUVF9tNzUyTXNoS1ZCNlotb21lQmkxd3lzaXQ3bmJqOElBVlNHZ3lyNHFsVEc2b2dpb0lac3JJUmY3cWQ2U3hOQk4wQmFQYVFaT29QT2lwbXdKTkhOcktILWpQZGdJWS1VRmQ1OWNCNmhNZ3o5b3lHaE1TYWUzd2pBcXh1QlBPUGFoTk5CM2UwVkowcWJVcDJJWjJkZmpIbkFqMUxGci1lelhUWFI4Z2tLMzVVZ3ZwTk53NTdQNUkzRVA0d2txeG1FdnF0QWc3VEkzaWN1U1dKQUFuMmJ1SFE?oc=5"
+    },
+    {
+     "source": "Nice-Matin",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZkltaWVjR3hfRVR2SG5JckVlR1NyWXdvRERlaFh0dE5PSHJXWVVvVFZmWVRPeS1IdWpPQi02RVNxR25vNHR4RS1VVWlOd2QwODF2bHo4RF9BMF9iY3NVdm5UTllCekpOTXJFSEVvejhmYUdpRC1pY0V4cV9FYzMzS0FDcEJaWmZXZzk0NF9OMzJqVFktMFVGc01WX1JvdXJacnVzMkV4M3ZEb0pHY2ZvMUw0aTZydnpYVldTYmlNSFBsNFkzWG95UEhwaE1EbnpZOTUwNUVoQXZvSmdNaFI3Q0g5QTZmM0xKeHc?oc=5"
     }
    ]
   },
@@ -2505,6 +2539,23 @@
   },
   {
    "conserver": 21,
+   "id": "d5f760347f910a3a",
+   "titre": "En Suisse, Lugano, la capitale européenne du bitcoin secouée par la crise des cryptomonnaies",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTWxSa1FsSG1GdFJGbWxXcVBNTlk5NTFHNS1fR0ZFR2ZnRS14eE4zUERZZFhqaEFzRzBlVEwxWEFLVlNYLW5fYUZnTzRaR1pGZ0sySkJheklDZnNtVTBCQzJ5YWFMckRHeE9vaDJuRHNUNlp2a0Q5T2gzT2tYZkdqbHAxQ0h4Z2tpTzcxVnFCX3pPeUQ0WlJRYXBYVkxDMmw1SllUVTZFTktMNEJUM18wc0hwNGM3V3dZTHV6dlBFNnhlZERsRUQtOWExR3VTU1BVMVMzYWYwTm56S3N4OUx2TkcwcEFLMEJsMnZKTW8zM0Y?oc=5",
+   "source": "Le Monde.fr",
+   "rubrique": "Crypto",
+   "categorie": "crypto",
+   "genre": "recherche",
+   "publie_le": "2026-12-23T23:29:01+00:00",
+   "date_estimee": false,
+   "resume": "",
+   "score": 20,
+   "signaux": [],
+   "premiere_vue": "2026-12-24T19:31:43.378520+00:00",
+   "autres": []
+  },
+  {
+   "conserver": 21,
    "id": "bffe2eef60154e00",
    "titre": "Amélioration des pensions de retraite et des pensions de réversion : le Gouvernement concrétise deux engagements majeurs de son programme, deux mois après son investiture. – [fr]",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOYlBuR250a2FtVzR6dHAzek8zbTFndTRfUmpHNzVDYUtKdFFxU0l6TVIwclZCWUdkSkhrRnlZQ21pWFNLMTJuSlJBOTQ0cy1aU1gxNFBFdEItWHE1YUl5Z1p4TW85Qjh6cDlXTWRBZWU0MUU4anhYNA?oc=5",
@@ -2532,7 +2583,7 @@
    "publie_le": "2026-12-23T21:43:13+00:00",
    "date_estimee": false,
    "resume": "",
-   "score": 32,
+   "score": 26,
    "signaux": [
     "inflation"
    ],
@@ -2550,30 +2601,6 @@
   },
   {
    "conserver": 21,
-   "id": "f732f2ae7701f01a",
-   "titre": "Que sont les sanctions de l'OFAC relatives aux crypto-actifs",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSll3MC1FTHF0NkQyZHYtc1RBNzdaLTk5X0FnWkZWd1lyem1YX1RTZDdUNGVrSHlmZGg1T3RmUW5BN0w4WldnQlhObU1WNWRqOTBLdjdDR0pOS1RRWFpiYzEtR3FZemxmamhGWXBoakFvUnE4MkRhdjVaZUJLd2VHQnFB?oc=5",
-   "source": "Elliptic",
-   "rubrique": "Crypto",
-   "categorie": "crypto",
-   "genre": "recherche",
-   "publie_le": "2026-12-23T21:30:22+00:00",
-   "date_estimee": false,
-   "resume": "",
-   "score": 32,
-   "signaux": [
-    "sanction"
-   ],
-   "premiere_vue": "2026-12-24T19:31:43.378520+00:00",
-   "autres": [
-    {
-     "source": "Cyril Jarnias",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvWjBZSDJCdWVabGo5aTYyd1hJeGMyMURfOUlTWk5GSkxpcG04clUteVJ6azdrN0tQMDh2RUliM0dMMlRHM2FqYzR0UHhCWnNKM0RhcnhYTzk4UQ?oc=5"
-    }
-   ]
-  },
-  {
-   "conserver": 21,
    "id": "ed401b270a61d503",
    "titre": "La légère hausse des stocks de pétrole aux USA prend les analystes à contrepied",
    "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOR3dtVldCX3ZLX05mRGRvM2ZHbGlnWnpNczE4RUNtYnNiSlhHenYtbkJwQ1ZnYWZUaE03Q3l5OGVFNjNyWl9wclBDcjRjZHllLVZUaHlSNmhPYzktY3F2dDZIUnhsSUpCQ1pVS2hvYXpHYXFvSEN1RXFoNmo3NDlQdTlxNDNjUTUxejdHSmdtRjlSaHMyLWptZlNybThuSWZielp2NXJ3OXVOOEhDbkF5SUhNOWdSMVQza2JaSHJTYlFtU0VNYWJwT3lIRjVwbnJybXIxZ29NemZqX0lEdkg0MGFLQ0Y3WkN3MmNnT1JhSUl5S2ZOV0tSNEdPV1pqa0twUkNJVlBjY1UySGJoTFU1bE00LVRtQU9reWNPdUtmd1NyMVNrTEsyRnE5VE5pUzRCdVRSZ3Y2Yw?oc=5",
@@ -2584,7 +2611,7 @@
    "publie_le": "2026-12-23T21:04:00+00:00",
    "date_estimee": false,
    "resume": "",
-   "score": 26,
+   "score": 20,
    "signaux": [],
    "premiere_vue": "2026-12-24T00:11:47.975371+00:00",
    "autres": []
@@ -2601,7 +2628,7 @@
    "publie_le": "2026-12-23T20:08:00+00:00",
    "date_estimee": false,
    "resume": "",
-   "score": 26,
+   "score": 20,
    "signaux": [],
    "premiere_vue": "2026-12-24T19:31:43.378520+00:00",
    "autres": []
@@ -2744,8 +2771,8 @@
    "titre": "Cac 40 : Alors que les prix du pétrole chutent, le CAC 40 poursuit son ascension vers les 8.400 points",
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTDdQU0tzQzU0UmxzcEN6Y1RoU2w4VlpNWkpkN3pQZ3NJR2NNRkU2MmJXOV92MGlrcWczSUp2dG5MaFFjTHhKUmZuMVMzT2ZxQnB6b2xwUU80Ukc2cU1MUTg5VGdYTjh5eXc0NVRYSlpVaWxYeUlRaTdhZ0VIc1hWd1U2Rl9rTXRPVGNqTmhKWWw4ckVPTElheFVWNkZfSDkwQ3Y2dGhlVHhwOGhOTHVUSGZUS0hzZVhuT203V3BmTWRtVm4xRXhhRHJMNXBmZ1hYLXBjQVFpNE0xMm1lTWZBVXZaUnR0blhmLU1jZVNjWlRaY1pGdHF0Umd1ZjNpdw?oc=5",
    "source": "BFM Bourse",
-   "rubrique": "Marchés actions",
-   "categorie": "marches",
+   "rubrique": "Géopolitique à effet marché",
+   "categorie": "geo",
    "genre": "recherche",
    "publie_le": "2026-12-23T16:42:23+00:00",
    "date_estimee": false,
@@ -2883,30 +2910,8 @@
   },
   {
    "conserver": 21,
-   "id": "cbd6ea8da822428c",
-   "titre": "La chute du pétrole nourrit la confiance en Europe",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQMncxbnY2aHk2TGJEZXYxR0hQQlpfT0pBT3dER2pKYUpHV2s4U1RHd1pHZFp3RkwxS3hTUERoaW5GMHNmT3BLLUpRZEtYdHVXTWYwdzRYeFBqRzFxZjFYR1ZGSGE4cFRiWm9jemJVbE5rQkphOVdaMnV5LUlGZ2w5ejAySGNjUjIySkZrWU1jbHJYRWJFc0dhTk9mU0sxa0pBOTVHemx1d0w5eGRRTHlpWVczNzR2MDlwV3NMZEgtaHktRTY5Y1Z1ZEJLRmtQTkJDQWc2Yy1UTDNvYm5wTU1WdXF6elBJQ2czRV9MalZRdm05bkZjaVJ0bHNWTUxuRWs1NlRBRGRWWDZEcnNxcTFGRQ?oc=5",
-   "source": "Bourse Direct",
-   "rubrique": "Géopolitique à effet marché",
-   "categorie": "geo",
-   "genre": "recherche",
-   "publie_le": "2026-12-23T11:41:00+00:00",
-   "date_estimee": false,
-   "resume": "",
-   "score": 20,
-   "signaux": [],
-   "premiere_vue": "2026-12-24T12:19:48.751878+00:00",
-   "autres": [
-    {
-     "source": "France 24",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcFhJWmUzdkNRWWdSQjVUSFUxZFRTSndkOGdjWVZUV29RTXRoWVE1VnJIWHM0ZGdwNTYwZUt1SWhMMkR1R0NJa0RNamxsMWF4bk5QaUNTQ1NwOFYwQ2pIWTBzTG1XakJ3N2Y1bExia0gxYUhPMnZmc0ZTVTVQaTV6SXJDclFjT2h0MzBCa3lQaTExUHF4OTJFVzlGbFNxTDFIUENvbWRiR2VuVnJaWmJYWGpYQnpUQU5mWmxDdGhIb0x0WmdVUF82Z3ZSbk1hZFVvM1UzUk9jZHR3QXk4b3ZnTg?oc=5"
-    }
-   ]
-  },
-  {
-   "conserver": 21,
    "id": "a7bb1b8af48113ea",
-   "titre": "Livret A et LEP : 3 astuces pour calculer vos intérêts au 1er janvier 2027",
+   "titre": "Livret A et LEP : trois astuces pour connaître vos intérêts au 1er janvier 2027",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVkJmTlZaRlBaN1AwLXB2XzV1cTdNb0ZncFEwMVRHMEt3eVZXNVNSdUxpcGFnZUxOaXpONnM1S2NNMkJHYnNZX3FiRmVobTU4OGJIeVJKR3RJTFZ4R0ZsaDJub2lPV2dyd0p2M1F0WDZaX2hjLXJDQWpZZ2h3WFhHV21IbndFLVVmWXpuX09YdlhzTHU2NUJUdXdNdmV3LUNXOVZOZWY5UDQ3c3RNVWNhRW42T1JGaHVNNDh3OGhmLWNycXJLMFc4Z2VKdGtYUkc0VDNsRkNVQmtRajRzN1dMcmNvU0RhZw?oc=5",
    "source": "Le Revenu",
    "rubrique": "Épargne réglementée",
@@ -2979,6 +2984,14 @@
     {
      "source": "MoneyVox",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVXNrRnZVQUpISm9qMWNvNEJUdDRzdXhicE5EOERlN21lbHRyZS1QNkJwbzlKNFJfMDRlR1F0YXNIZHI0dUtQVDhMZk5TZDA2YjBxZTVoQkRYdlZ0RzF2SHFRNm85SnFMUXI3dlplbHVJQkdzcUhzbVRIVHJ2QTJwcFBnQXpMcVdOLU5XM25XaXZEUHJGSHduN1J1ZE80WUZvVHBOb0tzTHpDbmgwRWFieUx6dnJmOVpCdVE?oc=5"
+    },
+    {
+     "source": "Investir Les Echos",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMTdpb2dNaVZCajlGVVh2cTVfN1pqV3hEakY2MkNuaVpCWENSSWZPU3FoV1RGSG5nNFRDUHh5SFpZNWgzN0tCZkFJQU1kdHNENHhya29fcm5IbjRzSXVBYk1PZGxsOHpaNm03dXBGeUVJUFFDdTdRQWU5RUVpR2dpWXpkV1BxQ3Z4TXdWdGxQUVdqVW1ZUDRMRE1HWDgzYk1JTzcyOFFNbndCckViaUZ1Y3JQejdpTlVLY2k2RVdSRQ?oc=5"
+    },
+    {
+     "source": "L'Argus de l'assurance",
+     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQUGFSQ20tS3h5TlN3MGktYUJBZ3VtbDBFdjA5UlJGQmRzNFpDN2FaNldXczRXa2Z3QzVYaURpcmQwV2xHNTZHaGNtMUhObTRaZlRDOHBhenV0SC1BdC1tcjBMWlpLZkRSNTJBeDRDX21sYk9fTUYtbDVPc2JVS2dKdW5IQURRb1Jvb1QxeXJiVTFjQjVTY0hfSUtPcWozQVJMeDdsY3VjRTBEY1pXNFBzNzBSamJrMnVJOENRY1F4bGZlQ3BVeVljemdpLWFaVmtya3Y3c1BTNG5lRlZqTlBkYTVrSWhVVDE5U29sRG9lWmdhU0x1aXR3dGJhWV9lNlZEbmZiaUZBM05nemg1eGJ1YnZmMnkySkpjZllJS1B6eGJTX1pTb1E?oc=5"
     }
    ]
   },
@@ -3014,12 +3027,7 @@
    "score": 20,
    "signaux": [],
    "premiere_vue": "2026-12-24T19:31:43.378520+00:00",
-   "autres": [
-    {
-     "source": "Yahoo Finance France",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWGtpNEhqMUQ1V3FpZ3dXTDFCWE5MRGY1dDFFaUZoTjdwSFBjdXRZYmZKOHpuN2dtelczV3F6dXZ5eE0yVUZsU0hFRTU0Sk00WmxEbG8tdlJ6SDF4Z3VTMUV2NXFvQ0hhVVZfTFlUeHNHVWV0WFFpTE1DMHJzQ2dEVjhPNVFjSUFh?oc=5"
-    }
-   ]
+   "autres": []
   },
   {
    "conserver": 21,
@@ -3100,6 +3108,10 @@
     {
      "source": "Meilleurtaux",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWnA2c0JTc2o3cTNVczRTNTJ6NWhSeXIxdDBfQ0kwa2ZtdFlUcEs0QUgyd0JfakYtTEJ0eEs1OWFhdF83dEhENnZQQWtpRDlIOXZTMHJuLWN2dXVOX212elA5TDZFXzZSRU84SVE5QWlRVm1DOXZYc2t2WXJnNno2U2tMaFRJSklySWdEUlVBMWVUMnhHSnl2dko2M2czZURKWEE2R2VFbU9uSlowRWFLM3RnalB6OU0xejdnMVpQTnJnZ2RSV0JuUA?oc=5"
+    },
+    {
+     "source": "MoneyVox",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ0xXQnVKa2xhU3FLNUR1cnJuWWdtcGZtNV9QdGtBWVFmVU14MGt3Z0lvZm91Q2Q4N2tqd3FjTHotX1VzS29QTDB5NVNYVDJNd05QM1VBTjBBU2xXSFRQUUJkbjVsb1ZQWTZiVmJhVGhsblR2YTRFTHozU240NHFNZWY3UG5BcmJiMmNKRU1fSWRyV3JrbHdDaE04UHRJLU5TLVItMjhlQXMxbGhIR3BZdVkwLVYydnM5clpmSWc2VTVNUlRJVFVQQkZR?oc=5"
     }
    ]
   },
@@ -3192,23 +3204,6 @@
   },
   {
    "conserver": 21,
-   "id": "3301fa8a5da44739",
-   "titre": "Le cours de Bitcoin bondit de 10 % après une vague de liquidations crypto de 600 millions de dollars",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLU1CSGJIQ0FLV3FzUU9HdFpwV2F2UW8yb3ZiOEtkNjJFWnlMN1BJNUx3QW5QUDhaZ2h3SkpfWGE0VG1XWnV3bzN4YmNrZFFROHdfZ1FRVFRCVE5EOUpCTktzckpxYnZUcVJTVUM4UXJ0eWZMNlF5TldfamZmeG9vdm1idzk1RTVicndqVG5IVkw3djA?oc=5",
-   "source": "Yahoo Finance France",
-   "rubrique": "Crypto",
-   "categorie": "crypto",
-   "genre": "recherche",
-   "publie_le": "2026-12-22T23:55:03+00:00",
-   "date_estimee": false,
-   "resume": "",
-   "score": 20,
-   "signaux": [],
-   "premiere_vue": "2026-12-23T12:10:16.873124+00:00",
-   "autres": []
-  },
-  {
-   "conserver": 21,
    "id": "00cf5bc6730710d0",
    "titre": "Comment le Hamas a utilisé les crypto-actifs, et ce à quoi il faut s'attendre",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYUwyYWFHOXNIcEpmQ0hHS0RWeFg4eXExTzU2aHZUMFRuSlpFNTRGMWhVN0QyYjg3djBhdlhTWEVBanhRMXNKZ25rTzVnOGR3bnU0b0VsRHlaX2hGdXI3Wl9XdkQ4aUVXYjRsZmFGLXMwcnVENU1XVFozNWN3c0c5Z3ZWcGhzcVI4UnIxS2NmWE5HNVk?oc=5",
@@ -3265,6 +3260,10 @@
     {
      "source": "Les Affaires",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTnJaLVAxd0FNUkQyejdJcHRRRjZqcTBxbUozOUMxN29hZWRROXloODZPN3R4M1hNOUItRG5Ta3c2V1lPelh6Y1R1N1VXRGtsZ2tjOFdlcHJFMklSVnR1eE1KZHRKejhscmR3MVhtSTkxQlp2Y0k5cy0zV29fdjRmUGJYWnJvUmxFN0N0dEUtbGFlM2N0RUNJTGVxYllqSEx6alh5bmNn?oc=5"
+    },
+    {
+     "source": "Ici Beyrouth",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdDJRTTNGeUhCSk5UYjl3OFZzeXZPdmpQVDU1Vy05ckRDWVpGRzRhdmV5d1JQYnF5V21yZHludUJndk5mQXFldUFWNW1LTWZweE1FZ2NtWG1EcTNuRUpOX29uZ2NOLXdUd21KR25DbnBGdk9kaWZPTHE5elhlY3h1QXV0ZEhkQmk5Z0NZeWs3dkpfZVd1YXFTd1p6aUR1M0NOV1VocHREZmVvUENX?oc=5"
     }
    ]
   },
@@ -3338,6 +3337,23 @@
    "score": 22,
    "signaux": [],
    "premiere_vue": "2026-12-22T19:55:43.698596+00:00",
+   "autres": []
+  },
+  {
+   "conserver": 21,
+   "id": "091d15e1c202af1c",
+   "titre": "Les prix du pétrole bondissent de plus de 3 %, les tensions au Moyen-Orient menaçant l'approvisionnement",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNUo3MEVkMDFCd3lYbS1ibFJ4dzZsMjdJMk11bjcyTTcwYzNaLVRkMzFucDM4bXFSaGRibjg3SVlKakRtaUx5S1VKekZOaC1hLXRLeFFUN2pabW1LQVNqMDN4SVphUHdSMmxvYURMRElBMHg3X09wT19rSXJkenhaVEdqSzRqdG1DcXBuUHpaWk5uZFFtczJrR1pmVmZXX2ZWZlZlYTE4YThTdGpDc2VfRmxXOVNLMVJLZ0VSZ215X0NIZlB6Z19wc25JZXhiRHNoTGdqRmpUWUVhUk5OeEh4Y3JBSWFxMkU?oc=5",
+   "source": "Anadolu Ajansı",
+   "rubrique": "Tensions et énergie",
+   "categorie": "geo",
+   "genre": "recherche",
+   "publie_le": "2026-12-22T14:40:02+00:00",
+   "date_estimee": false,
+   "resume": "",
+   "score": 10,
+   "signaux": [],
+   "premiere_vue": "2026-12-25T00:05:23.259741+00:00",
    "autres": []
   },
   {
@@ -3635,7 +3651,12 @@
     "loi de finances"
    ],
    "premiere_vue": "2026-12-22T12:35:42.241303+00:00",
-   "autres": []
+   "autres": [
+    {
+     "source": "LaPresse News",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTDhuSjBtTlk1NUVEZktwNmFhMm5lVXJybWJLWU9RYlVWOHpOV3FMVVpBYWZHS2hpbXV5NXF4MlJRS3E5LURZSWZqTUphOUxid0lFdThXN0FGM1Y0MEZzbTNzaklhSVZpc2wtcENGanZqVTNQS1BjT3dmazZ1TmdxNVIycGlwZkNSU3c4SzVRTlBLU3hWWGJuRVhXazQ2azBQVjhJSjBiRFA?oc=5"
+    }
+   ]
   },
   {
    "conserver": 21,
@@ -3756,16 +3777,7 @@
    "score": 20,
    "signaux": [],
    "premiere_vue": "2026-12-21T21:38:55.564725+00:00",
-   "autres": [
-    {
-     "source": "Les Echos",
-     "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPWUhrb3Z6LVJnUUh3anNlX3BhQ1Y3YWtKWlEyekZ5NEh0cEVhdUR3WHVtZzdSSjM0U0ZEODdvcGJlQ3dHQjUzb3lSY3RJZWdiV1RaZUpBRWY2QkFEMGFIOWJ2UHRqVXk2NE1zRElrMG5NWUFRbGNiRUhsek82NWJydTJfZ3plNU9yNW9tOTVMcXNYaXJ4RGNtWXdsYy1ILTVqR0taVHNwOXpXbXpuTHhuX0FHWnB1OUdVOUhleEI0QTNOZHBKdEtydEw5LWNvdVJLRWd2WEp1dVFDeTQ1SVRwSGtyNWdiU3hhZWhrYnZ0T3RYU09VaENKQWQ0dlE4MTlGaEdMQWF0dzAzNWUybWJqSVRRUVNyRW9sRWY2VUVrZXhHMTFqenhlY2gtQm1ycGtGa1ZLRHItbUx5eTYtbnZOWWwycllrUHdFdzZTRDJTQUctVDQ?oc=5"
-    },
-    {
-     "source": "Fortuneo",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMzN3VDJpZ19fLWVqVmxzZm56Q3JPTldkU2JMTDMxZmRjcjl3RncxQW1qcWFNY3lNZFpVMHNpdm9OdWkzVTdOOFU4QVNsYzlSRU5qNTU5azlLdFI3Skc1Ny00ZHQtWHNIek9WWlJadTN2OFpkX3BKVHRHT2E2LXBDMVYwWmE0NWNKcy16d0xyNDFTUWZtSHdUcTUyeUVIQXc2WkduMTBweWxnbnBCM0k3ZjJPYTdoRlhPc0VKVmFIM2VWaUxtd2QzQW5R0gHPAUFVX3lxTE5vdnU1Ylp0a0hTSzl5aTluc3dIWklLS3EyaHR6SWE1UVJ0OUdoeExrWV9ndkJzNy1OOFA5WGFxdkFtd2ZLdTJfTEhObm5Jel84WmlTWGY1NmJqMUJ1d2ZsaWxNY2l2bloxYUpFdWcxbVRzelZVZE96YmRwQ29vdXdZLXJyQUU4bDl6RHdxanpPcFdrUGM1SlhBQVYtclJZN0cxWGdmUUlYcnVSTEtUR0pKcnE0eV9nOEF0RlVhR1NsYnlmSFhZWnZ5Q00zR3Zwcw?oc=5"
-    }
-   ]
+   "autres": []
   },
   {
    "conserver": 180,
@@ -3848,6 +3860,23 @@
    "score": 20,
    "signaux": [],
    "premiere_vue": "2026-12-24T19:31:43.378520+00:00",
+   "autres": []
+  },
+  {
+   "conserver": 21,
+   "id": "0d5484af971461d2",
+   "titre": "L’Ukraine adopte une stratégie pour développer et intégrer son marché des assurances à celui de l’UE",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVngzNXNNNkEtV0VqNUhhenVYeDE0a1R1VG1FbC1HUUk0RHhrbGNoNWQ2WmozMjJWYXcxWmpWajRqUnJFTTFReVVuY1RoeUNuekRzV3BkSDh0UnljMVNrYjRBLUVqem1WSTNpTUwtZkR0aXBRbHdvZmtBck1VbDdqQzFXUUN2SlUtVi1uUWxhREhnb1RiTHFpNGtKQk9SNXZ2M0s4emM2N09UencwT0pPSHgyaVdNVFpTaWxqSGpKb1VoaFQyUjZVUWxBb2RjT0xKcU53ci1UWnAxV3JINUZtaTY0UkdWUdIB6wFBVV95cUxQeGJEdWRuRUI2THZESmdWTGZJQWZPTUpCaE9ZMTVxWUVRM3ZaSFpYNkMtclhKYlRYd0RaTHNHZXM0ZW9oUGs5ZjZkeER0VXJTdnZlN2p2eUVGcjM3VGdCQ1hLVTg3aVF6NkVyNy1yTjEzNFhTRlUyRkJCLTZNWFR2cWh0aTdNeWlJeVJuYWhLR2RqM05XNTRxVWpqUGpMd0VjVXREM3hDbElOWUt0TE8walNzRzJqTlpXWHBRXzhyOVZaTXVsMjFoN0hJR091RjhUVmtMTDMzWHVIbEVwVG9kVmpVZ2toSzctbmhj?oc=5",
+   "source": "Actualités Ukrinform",
+   "rubrique": "Tensions et énergie",
+   "categorie": "geo",
+   "genre": "recherche",
+   "publie_le": "2026-12-21T15:39:00+00:00",
+   "date_estimee": false,
+   "resume": "",
+   "score": 10,
+   "signaux": [],
+   "premiere_vue": "2026-12-25T00:05:23.259741+00:00",
    "autres": []
   },
   {
@@ -4129,7 +4158,12 @@
    "score": 20,
    "signaux": [],
    "premiere_vue": "2026-12-21T12:54:06.675057+00:00",
-   "autres": []
+   "autres": [
+    {
+     "source": "tv5monde",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZkZKcjBlVUZNTFh2UkRwcUYzbnBPUjNIVWtvZmdoRjNXQlc3ZmE0UHBXYmtNcEIzanBtY2lSRWZwQ28xZWNLSjNfdmxHNUVIQmhfbVkxSGllQ19lbVhja0dxS2U3TzlobkthcFoxMF9SaHRBUWtLM1JYT1BhQW9mY3ZJSm5HN2tQM1JGSkNtUVJuUUs4eWlyTFF0alhVdy1sVmUzZ2xib2c5a3p5aVBRdTJhNUNxdWFjRWlUdA?oc=5"
+    }
+   ]
   },
   {
    "conserver": 21,
@@ -4198,10 +4232,6 @@
    "signaux": [],
    "premiere_vue": "2026-12-24T19:31:43.378520+00:00",
    "autres": [
-    {
-     "source": "Pretto",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03UFM4UUxrN0gxeGVNdWdKdVpIOUFZdmpsbHBNOWQ0SDE4cjRSM1NLajJLTkhfS01FYkd4aFVPUzNQcUs0cmFKa0xLRHZrMW8xcTYtSUZYRFplTzRJOUFKQnQ4QVdnb3JLa1FB?oc=5"
-    },
     {
      "source": "MySweetImmo",
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWYW1GWno1aGlfTDJxdHktRk9CUHk3Vi1ibWtSM1gzaGFtZ0hZODUwV09zZ3hydzBwd3I5OFNQeTJnWG9JWElELU1YZ2l5a1I3TXUwOUxlaw?oc=5"
@@ -4335,23 +4365,6 @@
    "autres": []
   },
   {
-   "conserver": 21,
-   "id": "f13f4fbb024bfa75",
-   "titre": "Binance présente l’Ukraine comme un marché clé, sans s’engager sur le lancement d’une plateforme d’échange locale en 2027",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSFVwRjdfdHNTcDBBR1ZmMkQwTGkyLXVqcThZQlEwMURPaDZnOUloUnRmTVFkNXhub2hNZEdkbWlQVGpRRWs2NzBrNV9kOGpBakE1ZlJkZnhfQ0RuZWlERU15VVlTT2J0aHcwbjhubXFvS0VNYWJoSGZNU2FuVmV2b0ZoQ2ZDRmM1c21oQXFvR0V5bXVNVmU3REVHQWxteU9hUnM2d2M3Tnh1MV9uRUVJX1F0VEpVcE5lbUJJRWg2R2NMc3VP?oc=5",
-   "source": "CoinDesk",
-   "rubrique": "Tensions et énergie",
-   "categorie": "geo",
-   "genre": "recherche",
-   "publie_le": "2026-12-21T05:58:09+00:00",
-   "date_estimee": false,
-   "resume": "",
-   "score": 10,
-   "signaux": [],
-   "premiere_vue": "2026-12-24T19:31:43.378520+00:00",
-   "autres": []
-  },
-  {
    "conserver": null,
    "id": "04e12cdd669f966b",
    "titre": "Philip R. Lane: The December 2026 monetary policy decision",
@@ -4363,7 +4376,7 @@
    "publie_le": "2026-12-21T00:00:00+00:00",
    "date_estimee": false,
    "resume": "",
-   "score": 38,
+   "score": 30,
    "signaux": [],
    "premiere_vue": "2026-12-21T12:54:06.675057+00:00",
    "autres": []
@@ -4380,7 +4393,7 @@
    "publie_le": "2026-12-21T00:00:00+00:00",
    "date_estimee": false,
    "resume": "ESMA consults on simpler rules for CCP resolution colleges and resolution plans 21 December 2026 CCP Simplification and Burden Reduction The European Securities and Markets Authority (ESMA) today launched a public consultation on proposed changes to the regula",
-   "score": 18,
+   "score": 10,
    "signaux": [],
    "premiere_vue": "2026-12-21T12:54:06.675057+00:00",
    "autres": []
@@ -4397,7 +4410,7 @@
    "publie_le": "2026-12-21T00:00:00+00:00",
    "date_estimee": false,
    "resume": "ESMA publishes updated guidance on MiFIR transparency requirements 21 December 2026 Trading The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published an updated version of its Manual on pre-trade a",
-   "score": 18,
+   "score": 10,
    "signaux": [],
    "premiere_vue": "2026-12-21T21:38:55.564725+00:00",
    "autres": []
@@ -4414,7 +4427,7 @@
    "publie_le": "2026-12-21T00:00:00+00:00",
    "date_estimee": false,
    "resume": "MMF stress test parameters now available 21 December 2026 Fund Management Guidelines and Technical standards The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, has published its 2026 update of the Guideli",
-   "score": 18,
+   "score": 10,
    "signaux": [],
    "premiere_vue": "2026-12-21T21:38:55.564725+00:00",
    "autres": []
@@ -4485,7 +4498,12 @@
    "score": 2,
    "signaux": [],
    "premiere_vue": "2026-12-20T16:05:10.712274+00:00",
-   "autres": []
+   "autres": [
+    {
+     "source": "DHnet",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSGlyNk1DMjg0aWFiNkRjSVJiMGp2Vmd5Ti0zRzVMaU01WGlmeEZ6anFiYlAzMUNkcXU0dXBKN196STJScTA4TFExR084MmdHVHBneEtCTnhOVzhqLWFVQXFqUzVqZ01UVTVMN0FoVmxGa3kwX19SRDJETC0ybTUzMDM1TVk1VlVyd2hneEhMcnFBQWxDWXRSWXJpSnNGaFZaX3VCR0U5TEtFcVBkNERiR0ZmYkh4TXdRd0RlSnl1MDJRMFIyXzJXb0NfbW5vQ0NhTUk5eGpxSmdFdVB1cXFjVkQ1b2FqM043bmFYYU83Nk1wUUJMbnFlQl9JWWtNdzVNS0ZR?oc=5"
+    }
+   ]
   },
   {
    "conserver": 21,
@@ -4555,7 +4573,12 @@
    "score": 12,
    "signaux": [],
    "premiere_vue": "2026-12-20T16:05:10.712274+00:00",
-   "autres": []
+   "autres": [
+    {
+     "source": "Magnolia.fr",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX3h3QWVjWDV4VTRKSEw4OFA4aVBUUVVQYUZIT2R4S0JnbnNiOTRrVnVXdC1Kam1Nb2RSSWY4NVpMQmtfdGNRd0p4TTQxZ3IzbDdsWXlUbzkwa1JYVW1Fb2V1NlN1ZE1kclg1REhITE9zUzQ5OENhX1k1MjR6MHZEVldpOVNVaTFZdXpSOWV5Y1hWZTl3YkR3Wk5xUmJPeEJlRlR4b3E4Uk9zUnpuYTNkUXAzVHA5VDUyMHc?oc=5"
+    }
+   ]
   },
   {
    "conserver": 21,
@@ -4592,6 +4615,28 @@
    "signaux": [],
    "premiere_vue": "2026-12-20T10:44:04.419395+00:00",
    "autres": []
+  },
+  {
+   "conserver": 180,
+   "id": "19732f9e015d90aa",
+   "titre": "La BCE relève ses taux : Quel impact sur votre prêt",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWR1RnVzdmlIbzhKbVBhNEN0RnF3ZFAtSTBSM3l3a0E4Sjlzd0VOdFVrVTBrcFpOeGVNYl8wMzRfUmU0UW9XZUtheGxMR0FCSkJ1NTQxOGlTdkVPWHRzeGhFN2cxYW5JR0hMdjRUdzZOQ1pPNzNBekNVbDMySmxEamVXdUp0U19MZlBJQ0pENDJBUQ?oc=5",
+   "source": "Pretto",
+   "rubrique": "Banque de France",
+   "categorie": "macro",
+   "genre": "recherche",
+   "publie_le": "2026-12-20T08:00:00+00:00",
+   "date_estimee": false,
+   "resume": "",
+   "score": 12,
+   "signaux": [],
+   "premiere_vue": "2026-12-25T00:05:23.259741+00:00",
+   "autres": [
+    {
+     "source": "Banque de France",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObm96a0o1bkd1S01sX05NTUx2bVZlWHZrTEswVmt1R0ltd3ZQY1VGbm5fY3I5alJjRk5ta3daQnBPNG8zeXhRbGJ2NG9PTGtkYmtaNV9ac2tqT01feGc2dE1YenpiRXR3UXNuZlRCb2JQRGp0YU5jMWRYYlpoRVlrYmF3R2RzRHNtdVRuYnkzZnFuaGowUXNhaDlaZGFQb2M2djRXQk8wa3dENnpOOXRaVFZwUnI0dHpRTVRLU1lHUTRyOFRncUE?oc=5"
+    }
+   ]
   },
   {
    "conserver": 21,
@@ -4646,6 +4691,10 @@
     {
      "source": "Tout Sur Mes Finances",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVG9Lay02cmlwckUxUi1GQ2dRRGRhLWNVWk54UWpUSi1mZ3BoREhDLTM1c3VJYkhSUldNOE9aMVpxb1pZTjdPRkNRZm0td2o4NW5nc0NQVlF4YjhROXdIb04ybW1WM0RrS09LWVhzS0tMR1dMODFUNDZuRHJPb2ZyUmZCemJLUnpTWmVpQVpMTXRtMlpVNUFjQ08wZDNNRF92?oc=5"
+    },
+    {
+     "source": "Selectra",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQXVqSnBoNTd4U2ZPSkFQYnBBLUNXQi0xY3Y4ZXZUYlU2QVZTZnJaTVFhSk1vMTI4WUczWnNTVlYzWXFzN3RKODA2Ti1iS1BsSDBQeFBlZnpKVlpuTDdJMDlyTkFxQkItWjh4Uy16VUxBZ0Z2ejBMU3JTWk5rOEExdURKTWFDZi1PX0F3MmNsX1p4X054YU13?oc=5"
     }
    ]
   },
@@ -4715,6 +4764,14 @@
    "premiere_vue": "2026-12-19T15:50:27.238872+00:00",
    "autres": [
     {
+     "source": "CryptoTicker.io",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMGNDTVloZV81cnY5QVU0WkdlRHNUS2thX25GYmJ2MmdxMWhBamUtU2JKSzRESGNxUWxVQ1FiR0llQk5fTVNxeXk0Zk5YUXhTTnZqeC1fNTAteGUzMTFoZ0owV09WV3pJb054T21yRzdjWG1rdVpmLWs3R3V6QTRieW1iZw?oc=5"
+    },
+    {
+     "source": "Les Echos",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVnFySGhVZlNDUkdZTi03bzdERVViU1hJWnV3TjA4VE5zZXY4Q0V2aTB2NXhlc2cxM1hURkwxaHBnWWFmekxLU2pPZFhOampjZ29ZUk9JMVp0dzd0NkJtTnRyZnFKRmRjUDNOMTBQV0xrRXZiX2JUZ3JkQlBid3A1TVplXzZsQ2NnR2pLRTZlVHFEbi10a0hQaVdEMDcyLTVCdGJ6UnFOOGo1Z09ZYmtMUU9oOG1rR0U4Q1JV?oc=5"
+    },
+    {
      "source": "MoneyVox",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUHBaWTFSelZNTTNzek1ndl9nbHRNTnVaNmhLLU1HRnlRUjBqdDF6QTVObVcyRERyRDU3UURjQmt5VWxOemQ3QjVRQjlLYWNITkRXZzl1bzRvTFh2SmpwX2t6aUN6bmxkQnUyUGRtem5uM0s4ZEJuXzJlTHExTURZQ3hnajNFNW4xc2Z3aUVxbUFnVlA2WWJyZHhtZGlxWDVWOER3T1J3cVFFdG9pQWk4SFRweF9aemk5RmRMOGRhQXh1T2FnSWc5NVhaWEZhNXNPM2p6RDcwTUhZLXR6b01jSw?oc=5"
     }
@@ -4780,6 +4837,10 @@
     {
      "source": "Sud Ouest",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRXZjOEZrYWN2MzN1bWFwSElzbjhPZEpVdnpKYmhvRXp2NzdtLXhrN2RzTGdXNlBjdE1DdlRyV2RJeVNhVmticUZ5SzVWT2tCNHcwNklGdzc0Mkc4eG9XQ1ZDdmxqMHZGS2V4c004YzFLaU9BY19Wd3JlUG1lR3hrZVZjWUU0Z2p6ajRnSGMtYUlRMkFLU0hPTTZsbmlodDRvWmt2eVppUHpVcHEzN0FBTURGdHVhU002MFJLa09HNlhDYzNYYVE?oc=5"
+    },
+    {
+     "source": "AEF info",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZ2twbFZiTHZSdUZqZlBDYkQwWHVRQlBvUThma3otTFN0Q21Bd1RTeDRaX3BwSFdraW9pdkNITGVYSnhubXE3N0pYQUVQbDJlYWxud2ptVGx2T2R3WHdkNkpUWWNnM0ZTTjFHX1l6RWxiOWZWZjBVTkR1NXhNNElvSWhYdVZZMHd6ZkU2cmc2bXA0c3RvV1cyX2Z0MlVMTzNDbkZKRjlkNkJiSkJNdTVOVF82blMwS0pQRGVVaEgwSFV3MDVZcGhNSmh0bG9lbnJ4SWVKNGFwbEtVeVdqdFE?oc=5"
     }
    ]
   },
@@ -4893,6 +4954,10 @@
     {
      "source": "L'Argus de l'assurance",
      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNNlo3SUdwbXpSR2hzaUhJbnpsV2pZaENRM0F1eENXQnVwSTQ4MUY0dk9iVzg0SFRyeTBGUnJoRTBqeUJmMlFZa2QtalA0OXJiUTVienhGZTVNRnYtdDQ0M1BHN0xrUFdaczI4N21HeTcyZ3BOcXdSUkkzaGlxQnZwNEJlUWRNMGo1Y2NtdlU0anZ2WFN4cEM1d3RQMG84MkNLZjI4M3h3bzhMcGhNem9QR1J4NUNfd2FSSUJmZnFBbXMxZGNxZkZDTjY4WlFONjU4QVN0Vi1LYjVRczhZQ2pvbGVRakhnSEhSMmdFeS1fYlZfdVR6WGdldERhWk1nMUtHRkpoQnFRQjJSX1Vsc1plOTAteVdGSlVnX191aXBBYU00MXR2OE9sa1ExTEp4ZjdNVUY4NUFYdU9YWlNYWXNhLVVyV1hucUd5LWdzUWFNaENqbmotS2MxQ3JKRlBKLUNkbVl0WEhNSDc2bFdRdU90N2FNOE1XQQ?oc=5"
+    },
+    {
+     "source": "Club Patrimoine",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jVnlLdFZRRFZ1aHpWaDZ1bGtMSGQxUEJrWGUxakZ2MnFINW9YcTc1YWM0VEgwSkhVTHQtZVB5eEZsNkRDam5rZE5aMnZwdHVUU0poREQwMEw3SmxKMm1pNg?oc=5"
     }
    ]
   },
@@ -5001,6 +5066,23 @@
    "autres": []
   },
   {
+   "conserver": 180,
+   "id": "dbed2f3ec1a123a5",
+   "titre": "Comptes inactifs et assurance-vie en déshérence : quel bilan après 10 ans de Loi Eckert ?",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBISzE3U0hpUEJRaTBZS1gtNHQ2RkY4c1NqbHlQNl93TEQydlA3eGlHTDRWMWdETjJuSmNYYjNLWGl5ZHFOVEs3NXUxdEFkZDZoTEtyQnR1TFYzNHdnOS1qTl9ZTHFoZzAydUw3WFV3?oc=5",
+   "source": "Club Patrimoine",
+   "rubrique": "ACPR",
+   "categorie": "macro",
+   "genre": "recherche",
+   "publie_le": "2026-12-18T17:58:24+00:00",
+   "date_estimee": false,
+   "resume": "",
+   "score": 12,
+   "signaux": [],
+   "premiere_vue": "2026-12-25T00:05:23.259741+00:00",
+   "autres": []
+  },
+  {
    "conserver": 21,
    "id": "3090289fe98987fd",
    "titre": "Bitcoin Lille : Quand l’IA paie en Bitcoin",
@@ -5034,23 +5116,6 @@
     "loi de finances"
    ],
    "premiere_vue": "2026-12-24T12:19:48.751878+00:00",
-   "autres": []
-  },
-  {
-   "conserver": 21,
-   "id": "193e72df896e36b1",
-   "titre": "Livret épargne : DISTINGO Bank relève son taux de rémunération à 2,50 % brut",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZjlHRkI3NURsc2FXdWdOclN2enhnWW1PVWEzSkpVMURJWDFDeXBmUTVCa1NacjVDR3ppOEJwM2Y2eU5qZVlkSmJrMUg0OEMtbTBlZUNGNUJlM0t6cGpPQTNXaHdPQ2xMS1NNZFpIQWZUbHBIUWUtTy1EZDJ5RnJlR1RuTlBtX0w3eUE3Y3c4WnY0bW8zZ0NRT2ZBMllhU1pUa183Nlp3?oc=5",
-   "source": "FranceTransactions.com",
-   "rubrique": "Épargne réglementée",
-   "categorie": "taux",
-   "genre": "recherche",
-   "publie_le": "2026-12-18T17:16:05+00:00",
-   "date_estimee": false,
-   "resume": "",
-   "score": 12,
-   "signaux": [],
-   "premiere_vue": "2026-12-24T19:31:43.378520+00:00",
    "autres": []
   },
   {
@@ -5236,22 +5301,229 @@
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeEtWaU5xZklIM2pSbjl6aEdoNG5yZ0Jra29QdGI3cWdRR1NLZGJVbVZoUXRTenVGaGc0UmdSVlhMX0NVeUtmLWpkaUhhWUJiNTJQaEgzYUdfTFYxMWZTQkdTNDB2YWZfY1VFNW1wb2g3REtER3FHZWlFZTRIX2VJSlFoOUJEYTFmMWNkY2ZSOFd1WG05dl84MHNESkJZR2VKX2dUaldaS3ZqS1RvZW5pd1RDVDJUc1Fqb01QTU9Yb2tFM252OVlIY3NzNHJnTEZrRS1TeGFFaTQ4SGpQVWQ4?oc=5"
     },
     {
+     "source": "Tout Sur Mes Finances",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOVZIVDhSSUxhYTFHYlNHZlM3dC1IQWJFVVB3NDU4RzFQRVMxRjNMYTVBdERMWlRfZUFNUng2SlJGQWdfMS00Ty1wY1BsZGtGXzRRVlRkUUFFMmZiWmhDVDE0VGVtbXpMVlBXMnZsTzN3THRBQVVLOHBnNE1tT2xXeGlfaFg2SWpNeENXSUdpb2x5Q3Q5aGtDMGYwdG5sdk9uaXdieUtHZ0NTWGJ2MTFVRWxmTmpSd1F2S1pFVnhXbmVlVUpFRFRJaQ?oc=5"
+    },
+    {
      "source": "Le nouvel Économiste",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPblh6MzVkRGJzay0ybldkVUZIcVg2dmdLeEt0OFJMSy01bV9rRU1ZaWRXekItVWZ2bF9sUmlFRWZueVNXSG9lcnRrWTdMRWhkWG40VXFuMmEwNEFuajZScUNtTzNWeWVWcUdRbDJPRlVvUENZa3E0NXdkUUJUWHhDRnFCY2c0SGdLVjNXaVB4THAxd3JBZlptaVJfUVJmem9EZlllNVJxRWZsMkJ1dDF1RU5FMEtlOFJjcEgya1RGd05hUVBXLUE?oc=5"
     },
     {
      "source": "Finance Héros",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XSVl5aEhOUzZlRlNnRTBWVllDZklDRDN5ajV0Zm5yUy0xNFNlMW5Bem9WYzRtTUx0QV9HeEx3RFJQUFFIZWR5NEtvOWJMVnpMWlV3YUY1R1Ztc2ZFajRtZjFhU1BoS2c?oc=5"
-    },
-    {
-     "source": "Pretto",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWR1RnVzdmlIbzhKbVBhNEN0RnF3ZFAtSTBSM3l3a0E4Sjlzd0VOdFVrVTBrcFpOeGVNYl8wMzRfUmU0UW9XZUtheGxMR0FCSkJ1NTQxOGlTdkVPWHRzeGhFN2cxYW5JR0hMdjRUdzZOQ1pPNzNBekNVbDMySmxEamVXdUp0U19MZlBJQ0pENDJBUQ?oc=5"
-    },
-    {
-     "source": "Club Patrimoine",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBISzE3U0hpUEJRaTBZS1gtNHQ2RkY4c1NqbHlQNl93TEQydlA3eGlHTDRWMWdETjJuSmNYYjNLWGl5ZHFOVEs3NXUxdEFkZDZoTEtyQnR1TFYzNHdnOS1qTl9ZTHFoZzAydUw3WFV3?oc=5"
     }
    ]
+  },
+  {
+   "conserver": 21,
+   "id": "bd8d0c7a2c8e12ef",
+   "titre": "TRIBUNE. Pourquoi la République islamique ne met-elle pas fin à la guerre pour sauver l’économie iranienne",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcldYZGQ2M25kMnJZcDBKV2w1cmlsWmNDa3VTT21URWdGS0x3UV9CVUtrNUlVSzV1X2ZNbUJrZS1oQV9Ga2k1Ry1FR0hFY1loc3B2emotS0NDUkdDQjFWNi1uc0k1dDE3OUg0RUR1dVd6R2lfYl85Nk5QV2RqOWY2azV3VDA3WW5EUlZJaDZEZWtObDlMbmJ1TzVqaUdmc3FCclJEOVU0clljZ2tobU5MTXMxeVB5T0lmYjFfekxjZXBBQ0pLQUVCa1FyQk1KRWplYkU3dHI3NGZYdE5lMThaTlJOWDc4ZDVm?oc=5",
+   "source": "ladepeche.fr",
+   "rubrique": "Tensions et énergie",
+   "categorie": "geo",
+   "genre": "recherche",
+   "publie_le": "2026-12-18T10:15:00+00:00",
+   "date_estimee": false,
+   "resume": "",
+   "score": 2,
+   "signaux": [],
+   "premiere_vue": "2026-12-25T00:05:23.259741+00:00",
+   "autres": []
+  },
+  {
+   "conserver": 180,
+   "id": "ba076be3fe27b215",
+   "titre": "La Banque de France et Euroclear lancent les premiers titres tokenisés",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObWVkRGJjQjlDMTZMVkJzalk3aVAtdnBDdlRSYXpEbzRjV2FRX0FUaU1NVFd4MVdqRmVIeS1NZlJ6czJEb2FxUlhjS25wRnhrQm5QbmJ2cVlDdDJUYk9DbnlWUXdEQnh5RFRJSGxwNXB3MlBhNzVjb0dtTlhZLUZlZERtYm1ZQ3VJcFlVdGtmTjFHcTM5SDFOQ3NXLWRGMGpCbnBOdGdUYlhtRERlTm5Mc1NFV0YtTU9fb1HSAb8BQVVfeXFMT1RKRHlsa3p1dy0yXzRrTmtvWks3YUVZSDl5WFdMcjRfTzB2NENkSjlCM1duWEdFd0YxUDBkamZDMlVSbEpGblpnU0pfN0tIODI3X3JGeGVCQi1QUzQxd2lMYjJRbTc1LVNzR2R4a2FjTUVYZUw4bzVjMl93X3p1V19PTFkwUG9ucUFTSm1pbmNPeHdfTlNPVlRaRTN3eExGVHpCX3NUNldtM2RxWkoxNGtJUEY5X3RPakJjUkk5aW8?oc=5",
+   "source": "Daf-Mag.fr",
+   "rubrique": "Banque de France",
+   "categorie": "macro",
+   "genre": "recherche",
+   "publie_le": "2026-12-18T09:30:30+00:00",
+   "date_estimee": false,
+   "resume": "",
+   "score": 12,
+   "signaux": [],
+   "premiere_vue": "2026-12-25T00:05:23.259741+00:00",
+   "autres": []
+  },
+  {
+   "conserver": null,
+   "id": "6f01335ae08c5ce7",
+   "titre": "ECB wage tracker at 2.7% in 2027",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+   "source": "Banque centrale européenne",
+   "rubrique": "Banque centrale européenne",
+   "categorie": "macro",
+   "genre": "officiel",
+   "publie_le": "2026-12-18T09:00:00+00:00",
+   "date_estimee": false,
+   "resume": "",
+   "score": 30,
+   "signaux": [],
+   "premiere_vue": "2026-12-25T00:05:23.259741+00:00",
+   "autres": []
+  },
+  {
+   "conserver": 21,
+   "id": "1d4efaf276dd3f49",
+   "titre": "Fonds en euros : pourquoi 2027 se présente mieux",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZXJGQ0hnMmVPUDlVcThhYlZXay1sLUlZaUxjY2VUTmZiay1ldk9GMnZCSlNsZ0Q4QmJjb2lCVnRYdkNJVUpRb2FPcDZONVYtVUV0Y3pPcjN4S09QUVVnMGs4bkhhRkwtWlJPTzRtbjFUOEZ3SG40OWNSRkhfZ2V3VFMyd2RLOGplMWlTUE9WZlFYWDRiMEt2T2hheU1xQTdCd3BlOVl5bTJyck9XeUVJTW04M0VEbjA1TV9OVXNmRjJXdnM?oc=5",
+   "source": "Meilleurtaux Placement",
+   "rubrique": "Épargne réglementée",
+   "categorie": "taux",
+   "genre": "recherche",
+   "publie_le": "2026-12-18T08:27:32+00:00",
+   "date_estimee": false,
+   "resume": "",
+   "score": 12,
+   "signaux": [],
+   "premiere_vue": "2026-12-25T00:05:23.259741+00:00",
+   "autres": [
+    {
+     "source": "CoinDesk",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSFVwRjdfdHNTcDBBR1ZmMkQwTGkyLXVqcThZQlEwMURPaDZnOUloUnRmTVFkNXhub2hNZEdkbWlQVGpRRWs2NzBrNV9kOGpBakE1ZlJkZnhfQ0RuZWlERU15VVlTT2J0aHcwbjhubXFvS0VNYWJoSGZNU2FuVmV2b0ZoQ2ZDRmM1c21oQXFvR0V5bXVNVmU3REVHQWxteU9hUnM2d2M3Tnh1MV9uRUVJX1F0VEpVcE5lbUJJRWg2R2NMc3VP?oc=5"
+    }
+   ]
+  },
+  {
+   "conserver": 21,
+   "id": "77840e24aa4b3481",
+   "titre": "Le rendement réel du livret A, net d'inflation, redevient négatif à -1,07% en décembre 2026 !",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0YwVUNMVHVZMGFjekk4VTRDVThyZzFyRW1LTW9PMTdHT2hCdGFwMHpFN19JbmJySWY1a20yMFFUNXZUU09hMV9JV2w3bl9Ca1B1UzZuMy1QOTRzOW5PX01ZLUt5V1V5VzRIV3lyZERhR0lLV0VlWFF4NTZFaHJLQVUwbWdrMWc0dWk4ak5jM2pYTnFfcjhmVlZB?oc=5",
+   "source": "FranceTransactions.com",
+   "rubrique": "Épargne réglementée",
+   "categorie": "taux",
+   "genre": "recherche",
+   "publie_le": "2026-12-18T08:12:02+00:00",
+   "date_estimee": false,
+   "resume": "",
+   "score": 24,
+   "signaux": [
+    "inflation",
+    "livret A"
+   ],
+   "premiere_vue": "2026-12-25T00:05:23.259741+00:00",
+   "autres": []
+  },
+  {
+   "conserver": 21,
+   "id": "c06f256957188857",
+   "titre": "Plafond du Livret A relevé à 30 000 € : bonne ou mauvaise idée ?",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcHJISjh1WUxBSm1FZjV6eXFELWVYY0FsUWZvSC1CcWFuUnJvUWlUY2NNYjN0MDhIaUdDVEtnRE5ReDJfRnJYUzR2enpRS3R4YTFObFk5UFhFM1ZQMmlLNElVMEM0TXJmV01jaHRVdVR6WEdyeXVpdGhseWVDaTZMQg?oc=5",
+   "source": "Finance Héros",
+   "rubrique": "Épargne réglementée",
+   "categorie": "taux",
+   "genre": "recherche",
+   "publie_le": "2026-12-18T08:00:00+00:00",
+   "date_estimee": false,
+   "resume": "",
+   "score": 24,
+   "signaux": [
+    "livret A",
+    "plafond"
+   ],
+   "premiere_vue": "2026-12-25T00:05:23.259741+00:00",
+   "autres": []
+  },
+  {
+   "conserver": 180,
+   "id": "f6beb908286876fd",
+   "titre": "Croissance, inflation, déficit : la Banque de France assombrit les perspectives pour 2027",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVVVRRTVVOVNYTF81U2Izekd3dHZDdTdmRERCZnFVQVlkZ2hKR2hCX0QtYmsxRUM4RlNoOEs3aTJpbHJDN3ZzX0ZWQW1Cc2xvaXZIQkxPWk00aHFKVkM2dmRRaU42RXEtRGNKSm5PZ1JNWXV2T29ZeWpvTXMwVnlaaUlXRGpPZWZ0Zkdpd2Nua0xCS0ppQ05pTjYzUFBvajQ0cjRrSjN2VTE4NGItMGpkeGRrdERaSkk?oc=5",
+   "source": "ABC Bourse",
+   "rubrique": "Banque de France",
+   "categorie": "macro",
+   "genre": "recherche",
+   "publie_le": "2026-12-18T07:34:14+00:00",
+   "date_estimee": false,
+   "resume": "",
+   "score": 18,
+   "signaux": [
+    "inflation"
+   ],
+   "premiere_vue": "2026-12-25T00:05:23.259741+00:00",
+   "autres": [
+    {
+     "source": "Les Echos",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQX2lZTnlFQUFneE1xb21saTA3WWd1Z2lmV1FWRWJZZ2EzSk42S0NhM1JLeDI3Qmt4RHFRbjNQV1NvREEtZ1h6OFZvbDJxQWtvSGJFOUsyU1RLMlA3Y1d5X1RYSFlDOG1DZGhNdndxWVBXQS14alZWUXFpdjZSYVlRNWlybkkyR1F6ZVdhNE9FN0YtZFJYTkVrZ01vMmZtNFp4SUdNRGdNS0VVR0NZc2lWLTBubVRadTR6eFRHSlFqbG9INy1qcXlqZ0pWQTY0MzAwaDlZVnlLNDh0cU5nSWxxdQ?oc=5"
+    },
+    {
+     "source": "Le Figaro",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVmdnRjByUkVFY0lEM2FUek5ESWw2Z1h5V0EyNDZYWUEwNUZKOXItZ01IbmgxV1Z4V2pKVkxnOGV4aHI2b1VUb29YV0R2RFEwcTljU0tvRzRLdXM4NEU0UExwYlFBTFRnQTVwRXFVZlRKZnpmVzJac0RDVnh2blJFeDhnZ0l6bVlhVXZ6eTJvUFdQR2xTSE11aVA1MGlOMWRyTUxOQjhZSEo5SFJSNmxEUml0T3ptUmZRMXAwOTVXR3YwRVk?oc=5"
+    }
+   ]
+  },
+  {
+   "conserver": 21,
+   "id": "4e603e0ec82db3a2",
+   "titre": "Prix de l’orge stables Ukraine UE, 18 déc. 2026 : EUR 0.13/kg FCA",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdmlKVHFtalVfSHZ0RDB5cUhlbWhWYzNFV0s3bG1wNFhpanM0MXgwOHJvVjZwazRhcm93N2xPZmhmRkVzaFFkYnJUdEVHVXZRQklKOVdOcWJ0Szh6cmdyVHJ1Q2RpcWlwSVV6QTBlN2IxN2dmNmlRNEE0ZnhKQ0NOQURrNkxpN0Y5WTVPcERCcjFCZE42VERKX2ZCS2RXTlk5UEtDSEFGRXhfWTZySUsyV3pLaTEzSG11MTdoX1R0QWhfd0ZfaDhmcm52U1VReUw0Q1NpNkVsZ0ZYdlRwSjZUSkR2VkhJNjNIazFPak5R?oc=5",
+   "source": "CMB News",
+   "rubrique": "Tensions et énergie",
+   "categorie": "geo",
+   "genre": "recherche",
+   "publie_le": "2026-12-18T07:32:52+00:00",
+   "date_estimee": false,
+   "resume": "",
+   "score": 2,
+   "signaux": [],
+   "premiere_vue": "2026-12-25T00:05:23.259741+00:00",
+   "autres": []
+  },
+  {
+   "conserver": 180,
+   "id": "eb9f5c8391c1f809",
+   "titre": "Enquête mensuelle de conjoncture à début décembre 2026",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc2J1VWdJdTlkbkN6M2hYLW9HU3NnX3VtZlZzV2c4OXpCRmpOVFBPTjBXVi1qanBkVGN4YzlUcHpyNFF3dFBIckNHRWM3RzRKMERHS2hTWno2Z2hVV0VtdkQxMklDUkt1TVVyMmluSk5wX0hwbExZNGhPeFhTM05LTS0zRVRWMkdOUEQzR1hhTHRfV1NNS1RpNkZBYw?oc=5",
+   "source": "Banque de France",
+   "rubrique": "Banque de France",
+   "categorie": "macro",
+   "genre": "recherche",
+   "publie_le": "2026-12-18T07:23:52+00:00",
+   "date_estimee": false,
+   "resume": "",
+   "score": 12,
+   "signaux": [],
+   "premiere_vue": "2026-12-25T00:05:23.259741+00:00",
+   "autres": []
+  },
+  {
+   "conserver": 21,
+   "id": "2a467849b187bedb",
+   "titre": "2020 en Bourse : krach du Covid, pétrole négatif, rebond",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xRnVCSUZTS0lmYVYxdHVnWnZhTVFETmgtNUYzRmNNb3ZBQXdtb2h4RXlDaGNhc05HczJvR1J4WXBwdjVscGZWelNWdU5naWRrQmFPbnV5dkc4VVg5Y24zMmxXWFZZQQ?oc=5",
+   "source": "Andlil",
+   "rubrique": "Géopolitique à effet marché",
+   "categorie": "geo",
+   "genre": "recherche",
+   "publie_le": "2026-12-18T06:12:33+00:00",
+   "date_estimee": false,
+   "resume": "",
+   "score": 18,
+   "signaux": [
+    "krach"
+   ],
+   "premiere_vue": "2026-12-25T00:05:23.259741+00:00",
+   "autres": []
+  },
+  {
+   "conserver": 21,
+   "id": "414d69df30c8f885",
+   "titre": "Marchés de l’énergie : reprendre la main sur l’incertitude",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOalY0a1pIb0VGTm5aUlRuMDVCWUZYeFBqZFBLeF9ZVG1mYnBUTHlXQlpYRVliN2lBN1hwVVpmQjJnWFp5Y0MtTVhyX3liZjJWMmtjamxsWWI1bkJ2QS1uYVB1cmQtQkUzX3NXU2VQTFFsaFBUX0ptT2pwUU42UUVpSDl6RzFqazdUWC1kcGpLZXBJQzZXV0Fpa2JVVktjZ184SkdSbElzZXk?oc=5",
+   "source": "Le Journal des Entreprises",
+   "rubrique": "Tensions et énergie",
+   "categorie": "geo",
+   "genre": "recherche",
+   "publie_le": "2026-12-18T06:06:42+00:00",
+   "date_estimee": false,
+   "resume": "",
+   "score": 2,
+   "signaux": [],
+   "premiere_vue": "2026-12-25T00:05:23.259741+00:00",
+   "autres": []
   }
  ],
  "sources": [
@@ -5282,18 +5554,18 @@
   {
    "nom": "AMF",
    "genre": "officiel",
-   "ok": true,
-   "nombre": 3,
-   "erreur": "flux direct indisponible (HTTPError), repli en place",
-   "secours": true
+   "ok": false,
+   "nombre": 0,
+   "erreur": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aamf-france.org+OR+%28%22AMF%22+%28%C3%A9pargnants+OR+agr%C3%A9ment+OR+sanction+OR+mise+en+garde%29%29+when%3A7d&hl=fr&gl=FR&ceid=FR:fr",
+   "secours": false
   },
   {
    "nom": "INSEE — informations rapides",
    "genre": "officiel",
-   "ok": true,
-   "nombre": 12,
-   "erreur": "flux direct indisponible (HTTPError), repli en place",
-   "secours": true
+   "ok": false,
+   "nombre": 0,
+   "erreur": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ainsee.fr+OR+%28Insee+%28inflation+OR+ch%C3%B4mage+OR+croissance+OR+%22informations+rapides%22%29%29+when%3A7d&hl=fr&gl=FR&ceid=FR:fr",
+   "secours": false
   },
   {
    "nom": "BOFiP — actualités fiscales",
@@ -5322,17 +5594,17 @@
   {
    "nom": "Direction générale du Trésor",
    "genre": "officiel",
-   "ok": true,
+   "ok": false,
    "nombre": 0,
-   "erreur": "flux direct indisponible (HTTPError), repli en place",
-   "secours": true
+   "erreur": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Atresor.economie.gouv.fr+OR+%28%22direction+g%C3%A9n%C3%A9rale+du+Tr%C3%A9sor%22%29+when%3A7d&hl=fr&gl=FR&ceid=FR:fr",
+   "secours": false
   },
   {
    "nom": "Crédit immobilier",
    "genre": "recherche",
-   "ok": true,
-   "nombre": 4,
-   "erreur": null,
+   "ok": false,
+   "nombre": 0,
+   "erreur": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22taux+cr%C3%A9dit+immobilier%22+OR+%22barom%C3%A8tre+des+taux%22+OR+%22taux+d%27usure%22+when%3A7d&hl=fr&gl=FR&ceid=FR:fr",
    "secours": false
   },
   {
@@ -5346,17 +5618,17 @@
   {
    "nom": "Marchés actions",
    "genre": "recherche",
-   "ok": true,
-   "nombre": 30,
-   "erreur": null,
+   "ok": false,
+   "nombre": 0,
+   "erreur": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=CAC+40+OR+%22march%C3%A9s+actions%22+OR+%22Wall+Street%22+s%C3%A9ance+when%3A7d&hl=fr&gl=FR&ceid=FR:fr",
    "secours": false
   },
   {
    "nom": "ETF et PEA",
    "genre": "recherche",
-   "ok": true,
-   "nombre": 30,
-   "erreur": null,
+   "ok": false,
+   "nombre": 0,
+   "erreur": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=ETF+OR+%22gestion+passive%22+OR+PEA+OR+%22plan+d%27%C3%A9pargne+en+actions%22+when%3A7d&hl=fr&gl=FR&ceid=FR:fr",
    "secours": false
   },
   {
@@ -5411,10 +5683,10 @@
    "nom": "Tensions et énergie",
    "genre": "recherche",
    "ok": true,
-   "nombre": 24,
+   "nombre": 26,
    "erreur": null,
    "secours": false
   }
  ],
- "resume": "Sur 24 heures : Indice de volatilité (VIX) -14,78 %, Gaz naturel -10,69 %, FTSE MIB +6,08 %. 30 sujets depuis hier, surtout en macro."
+ "resume": "Sur 24 heures : Indice de volatilité (VIX) -14,78 %, Gaz naturel -10,69 %, FTSE MIB +6,08 %. 27 sujets depuis hier, surtout en marches."
 }
